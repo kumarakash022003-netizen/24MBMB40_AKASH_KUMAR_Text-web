@@ -1,0 +1,501 @@
+user_id,session_id,visit_date,vehicle_owner,delivery_region,referral_source,time_on_portal_seconds,pages_visited,query_type,concern_text,policy_awareness_score,misinformation_exposure,trust_score,completed_booking,booking_attempts,rc_cancelled,scrappage_stage,docs_ready,payment_issue,contacted_support,support_resolved,left_review,review_rating,review_text,agent_response_time_hours,agent_satisfaction_score
+U1000,S20000,2025-02-21,0,Bengaluru,Organic Search,75,7,Scrapping Details,No pickup confirmation,27.6,0,54.7,1,1,0,Booked - RC Pending,1,1,0,,1,4.0,"Smooth scrapping process, pickup on time.",29.7,
+U1001,S20001,2025-10-25,0,Chennai,Organic Search,117,4,Policy Benefit,High fees surprise,25.6,1,40.6,0,3,0,Visited - No Action,1,0,0,,0,,,37.5,
+U1002,S20002,2025-08-08,0,Lucknow,Paid Ad,56,4,Process,No pickup confirmation,23.2,0,71.6,0,3,0,Visited - No Action,1,0,0,,0,,,32.1,
+U1003,S20003,2025-02-25,1,Delhi,Organic Search,217,5,Documents,Unclear paperwork required,12.7,0,64.2,0,3,0,Visited - No Action,1,0,0,,0,,,26.3,
+U1004,S20004,2025-01-21,0,Mumbai,Organic Search,106,2,Policy Benefit,Scared by social posts,28.7,0,55.4,0,1,0,Visited - No Action,0,0,0,,1,4.0,"Smooth scrapping process, pickup on time.",42.2,
+U1005,S20005,2025-05-18,1,Hyderabad,Organic Search,41,4,Process,Unclear paperwork required,40.2,0,68.6,0,4,0,Inquiry Only,0,1,1,1.0,0,,,29.0,3.5
+U1006,S20006,2024-12-01,1,Chennai,Organic Search,150,6,Policy Benefit,Payment timeline unclear,35.3,0,73.5,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,39.7,
+U1007,S20007,2025-02-21,1,Lucknow,Organic Search,90,4,Payment,Scared by social posts,43.9,0,77.3,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,31.3,
+U1008,S20008,2025-03-12,0,Ahmedabad,Organic Search,91,4,Scrapping Details,No pickup confirmation,36.3,0,76.0,0,1,0,Abandoned During Booking,0,0,0,,0,,,1.9,
+U1009,S20009,2025-06-13,0,Jaipur,Social Media,78,3,Scrapping Details,High fees surprise,23.8,0,65.0,1,1,0,Booked - RC Pending,0,0,0,,0,,,39.7,
+U1010,S20010,2025-10-07,1,Pune,Social Media,82,5,Policy Benefit,No pickup confirmation,46.3,1,57.6,0,4,0,Abandoned During Booking,1,0,0,,1,2.0,Misleading social posts caused doubt.,25.6,
+U1011,S20011,2025-02-06,0,Hyderabad,Organic Search,173,5,Payment,Unclear paperwork required,4.0,0,54.7,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,23.4,
+U1012,S20012,2025-02-18,1,Hyderabad,Social Media,13,6,Policy Benefit,Booking failed at payment,37.3,0,81.3,1,1,0,Booked - RC Pending,0,0,0,,0,,,27.4,
+U1013,S20013,2025-11-05,1,Hyderabad,Paid Ad,48,2,RC Cancellation,Scared by social posts,23.8,0,58.5,0,1,0,Inquiry Only,0,0,0,,0,,,19.9,
+U1014,S20014,2025-04-11,1,Bengaluru,Organic Search,9,1,RC Cancellation,RC cancellation confusion,41.0,0,70.9,0,1,0,Visited - No Action,1,0,1,0.0,1,2.0,Payment failed and no response.,26.7,3.4
+U1015,S20015,2025-03-21,1,Hyderabad,Organic Search,167,3,Scrapping Details,Policy benefits unclear,18.4,0,51.1,0,2,0,Inquiry Only,1,0,0,,1,3.0,Payment failed and no response.,16.9,
+U1016,S20016,2025-04-09,1,Delhi,Social Media,38,1,Booking Help,High fees surprise,23.2,1,31.9,0,1,0,Visited - No Action,0,0,0,,0,,,39.3,
+U1017,S20017,2025-09-15,1,Lucknow,Direct,273,9,RC Cancellation,RC cancellation confusion,12.0,1,38.6,0,4,0,Visited - No Action,0,0,1,0.0,1,3.0,Payment failed and no response.,22.6,3.4
+U1018,S20018,2025-07-26,1,Jaipur,Organic Search,89,4,RC Cancellation,RC cancellation confusion,50.8,1,49.6,1,1,0,Booked - RC Pending,0,0,1,1.0,1,5.0,"Smooth scrapping process, pickup on time.",19.4,2.6
+U1019,S20019,2025-10-20,1,Delhi,Organic Search,193,6,Policy Benefit,Scared by social posts,22.7,0,60.9,1,2,1,RC Cancelled / In Progress,0,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",12.9,
+U1020,S20020,2025-08-31,1,Delhi,Referral,463,8,Documents,Booking failed at payment,33.6,0,79.7,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,27.2,
+U1021,S20021,2025-05-21,1,Pune,Paid Ad,219,6,Documents,Scared by social posts,33.6,0,79.3,1,1,1,RC Cancelled / In Progress,0,1,0,,1,5.0,Very satisfied with cancellation help.,26.2,
+U1022,S20022,2025-08-14,1,Jaipur,Organic Search,242,6,Payment,Booking failed at payment,17.1,0,76.3,0,2,0,Visited - No Action,1,0,1,1.0,0,,,28.7,4.7
+U1023,S20023,2025-04-20,1,Pune,Referral,62,6,Documents,Payment timeline unclear,12.0,1,49.1,0,1,0,Abandoned During Booking,0,0,1,1.0,0,,,11.7,3.1
+U1024,S20024,2025-09-20,1,Hyderabad,Referral,96,5,Process,High fees surprise,78.4,0,100.0,1,1,1,RC Cancelled / In Progress,1,0,1,1.0,1,4.0,"Smooth scrapping process, pickup on time.",4.8,5.0
+U1025,S20025,2024-12-02,1,Hyderabad,Social Media,35,7,Booking Help,Unclear paperwork required,24.3,1,45.6,0,4,0,Abandoned During Booking,0,0,0,,0,,,31.5,
+U1026,S20026,2025-07-21,1,Delhi,Social Media,26,2,RC Cancellation,Unclear paperwork required,15.2,0,50.4,0,1,0,Inquiry Only,1,0,1,1.0,0,,,41.8,2.3
+U1027,S20027,2025-07-04,1,Delhi,Organic Search,84,5,Booking Help,RC cancellation confusion,25.8,0,54.9,1,1,0,Booked - RC Pending,1,1,1,0.0,0,,,11.7,2.7
+U1028,S20028,2025-10-21,0,Hyderabad,Organic Search,108,5,Process,Policy benefits unclear,11.2,0,66.8,1,1,0,Booked - RC Pending,1,0,0,,0,,,43.1,
+U1029,S20029,2024-12-29,1,Kolkata,Social Media,49,5,RC Cancellation,Payment timeline unclear,29.0,0,64.9,0,1,0,Inquiry Only,1,0,0,,0,,,27.4,
+U1030,S20030,2025-01-08,1,Lucknow,Organic Search,101,5,Payment,Unclear paperwork required,58.6,0,80.3,1,1,1,RC Cancelled / In Progress,0,0,0,,0,,,23.9,
+U1031,S20031,2025-04-29,0,Bengaluru,Social Media,262,8,Process,Unclear paperwork required,28.4,1,39.8,0,1,0,Visited - No Action,0,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",19.2,
+U1032,S20032,2025-05-17,1,Chennai,Email,97,1,Process,Policy benefits unclear,9.4,0,51.3,0,1,0,Inquiry Only,1,1,0,,0,,,7.4,
+U1033,S20033,2025-08-08,1,Ahmedabad,Email,153,5,Booking Help,Policy benefits unclear,45.0,0,75.6,1,1,1,RC Cancelled / In Progress,1,0,1,0.0,0,,,35.9,4.5
+U1034,S20034,2025-05-19,1,Mumbai,Organic Search,196,9,Policy Benefit,Unclear paperwork required,43.7,0,63.4,0,1,0,Inquiry Only,0,1,1,0.0,0,,,14.7,3.8
+U1035,S20035,2025-05-04,1,Jaipur,Social Media,538,10,Booking Help,No pickup confirmation,41.7,1,52.9,0,1,0,Visited - No Action,0,0,1,1.0,0,,,14.6,2.0
+U1036,S20036,2024-12-31,0,Pune,Social Media,110,6,Scrapping Details,Policy benefits unclear,16.0,0,70.1,0,1,0,Visited - No Action,0,0,0,,1,4.0,"Smooth scrapping process, pickup on time.",35.9,
+U1037,S20037,2025-11-09,1,Jaipur,Referral,197,6,Booking Help,No pickup confirmation,49.7,0,57.8,1,2,1,RC Cancelled / In Progress,0,0,0,,0,,,1.4,
+U1038,S20038,2025-01-04,1,Hyderabad,Paid Ad,394,9,Documents,High fees surprise,52.4,0,63.9,0,1,0,Abandoned During Booking,0,1,1,0.0,1,3.0,Payment failed and no response.,5.7,2.1
+U1039,S20039,2025-07-12,1,Chennai,Organic Search,346,7,Process,Payment timeline unclear,38.5,0,74.7,0,1,0,Inquiry Only,1,1,1,1.0,0,,,23.8,4.0
+U1040,S20040,2025-09-26,0,Mumbai,Organic Search,18,6,Booking Help,Policy benefits unclear,21.4,0,71.6,1,1,1,RC Cancelled / In Progress,0,0,0,,1,5.0,Good support and clear instructions.,27.5,
+U1041,S20041,2025-03-21,1,Delhi,Paid Ad,62,6,Process,High fees surprise,27.4,0,59.8,1,1,0,Booked - RC Pending,1,1,0,,0,,,29.8,
+U1042,S20042,2025-09-13,1,Delhi,Paid Ad,46,3,Scrapping Details,Booking failed at payment,20.5,0,44.3,0,3,0,Abandoned During Booking,0,0,0,,0,,,20.4,
+U1043,S20043,2025-03-25,1,Pune,Direct,10,4,Documents,RC cancellation confusion,18.6,0,70.8,0,3,0,Abandoned During Booking,0,0,0,,0,,,54.4,
+U1044,S20044,2024-12-01,0,Lucknow,Direct,120,5,Process,No pickup confirmation,44.7,0,65.9,0,2,0,Abandoned During Booking,1,0,0,,0,,,21.3,
+U1045,S20045,2025-10-05,1,Ahmedabad,Paid Ad,159,2,Booking Help,Payment timeline unclear,60.3,0,77.3,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,21.2,
+U1046,S20046,2025-04-26,1,Lucknow,Social Media,226,8,Process,No pickup confirmation,21.5,0,63.3,0,1,0,Visited - No Action,1,0,1,1.0,0,,,14.4,3.7
+U1047,S20047,2025-08-11,1,Chennai,Organic Search,15,4,RC Cancellation,Booking failed at payment,11.8,0,50.6,1,1,0,Booked - RC Pending,1,0,0,,0,,,25.5,
+U1048,S20048,2025-02-07,1,Lucknow,Referral,250,10,Scrapping Details,Payment timeline unclear,22.0,0,54.0,1,1,0,Booked - RC Pending,1,0,1,1.0,0,,,31.4,3.7
+U1049,S20049,2025-09-22,1,Pune,Email,123,4,Documents,Unclear paperwork required,45.0,0,65.6,0,2,0,Visited - No Action,0,0,0,,0,,,38.4,
+U1050,S20050,2024-11-24,1,Mumbai,Email,146,5,Policy Benefit,Booking failed at payment,15.2,0,72.5,0,1,0,Visited - No Action,1,1,0,,0,,,6.1,
+U1051,S20051,2025-07-10,1,Mumbai,Referral,289,6,Process,Scared by social posts,34.7,0,76.6,1,2,0,Booked - RC Pending,1,0,0,,1,4.0,"Smooth scrapping process, pickup on time.",21.0,
+U1052,S20052,2025-08-02,1,Mumbai,Organic Search,117,4,Booking Help,Scared by social posts,41.2,1,55.2,0,1,0,Visited - No Action,0,1,1,0.0,0,,,29.4,3.0
+U1053,S20053,2025-10-22,0,Delhi,Organic Search,49,1,Documents,Policy benefits unclear,39.8,0,52.4,0,1,0,Inquiry Only,0,1,1,0.0,1,3.0,Payment failed and no response.,31.0,3.1
+U1054,S20054,2025-01-02,0,Kolkata,Social Media,209,8,Booking Help,Payment timeline unclear,35.5,1,52.4,0,1,0,Inquiry Only,1,0,1,1.0,0,,,24.1,2.7
+U1055,S20055,2025-10-16,1,Chennai,Email,54,5,Booking Help,Policy benefits unclear,20.7,1,44.5,0,1,0,Inquiry Only,0,0,1,1.0,1,2.0,"Took too long to cancel RC, support unhelpful.",30.5,2.2
+U1056,S20056,2025-02-10,0,Ahmedabad,Organic Search,4,3,Process,Payment timeline unclear,31.2,1,35.4,0,2,0,Visited - No Action,1,0,0,,0,,,14.3,
+U1057,S20057,2025-08-01,1,Chennai,Organic Search,213,6,Booking Help,Booking failed at payment,37.3,0,70.7,1,2,1,RC Cancelled / In Progress,1,0,0,,1,5.0,Good support and clear instructions.,42.7,
+U1058,S20058,2024-12-15,1,Chennai,Referral,50,2,Process,Payment timeline unclear,20.6,1,48.7,0,3,0,Abandoned During Booking,1,0,1,1.0,1,3.0,"Took too long to cancel RC, support unhelpful.",35.9,1.0
+U1059,S20059,2025-06-04,1,Lucknow,Organic Search,178,6,Policy Benefit,Unclear paperwork required,19.1,0,64.1,1,3,0,Booked - RC Pending,1,0,1,0.0,1,5.0,Claimed benefits received quickly.,7.9,3.2
+U1060,S20060,2025-01-30,1,Bengaluru,Social Media,54,2,RC Cancellation,RC cancellation confusion,3.9,0,46.5,0,2,0,Visited - No Action,1,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",11.1,
+U1061,S20061,2024-12-30,1,Chennai,Direct,236,7,Booking Help,Scared by social posts,42.2,0,71.2,1,3,0,Booked - RC Pending,0,0,0,,0,,,11.4,
+U1062,S20062,2025-11-05,1,Pune,Organic Search,29,2,Booking Help,RC cancellation confusion,5.8,0,58.7,0,1,0,Visited - No Action,0,1,0,,1,3.0,Payment failed and no response.,32.1,
+U1063,S20063,2024-11-12,1,Bengaluru,Organic Search,440,10,Booking Help,Payment timeline unclear,19.2,0,60.1,0,2,0,Inquiry Only,1,0,1,1.0,1,3.0,"Took too long to cancel RC, support unhelpful.",8.6,3.7
+U1064,S20064,2025-01-03,1,Kolkata,Direct,181,5,Payment,RC cancellation confusion,62.6,0,91.3,1,1,0,Booked - RC Pending,1,1,1,1.0,1,5.0,Claimed benefits received quickly.,20.0,4.5
+U1065,S20065,2025-02-24,0,Pune,Social Media,14,4,Payment,Unclear paperwork required,39.6,1,53.0,0,1,0,Inquiry Only,1,0,1,0.0,0,,,29.5,1.0
+U1066,S20066,2025-07-28,0,Chennai,Email,100,2,Documents,Scared by social posts,46.7,0,79.4,0,1,0,Visited - No Action,0,0,1,1.0,0,,,23.2,3.0
+U1067,S20067,2025-09-16,1,Jaipur,Paid Ad,506,12,RC Cancellation,High fees surprise,33.4,0,73.3,0,1,0,Visited - No Action,0,0,0,,1,4.0,Claimed benefits received quickly.,27.1,
+U1068,S20068,2025-05-20,0,Delhi,Organic Search,76,6,RC Cancellation,Payment timeline unclear,37.8,0,60.4,1,1,1,RC Cancelled / In Progress,1,0,1,1.0,0,,,11.2,1.0
+U1069,S20069,2025-06-16,0,Lucknow,Direct,24,1,Payment,Scared by social posts,45.1,1,52.9,0,4,0,Inquiry Only,1,0,0,,0,,,31.1,
+U1070,S20070,2024-12-24,0,Hyderabad,Social Media,79,3,Documents,RC cancellation confusion,14.4,0,54.5,0,1,0,Visited - No Action,1,0,0,,1,3.0,Payment failed and no response.,16.6,
+U1071,S20071,2025-04-21,1,Ahmedabad,Organic Search,86,3,Payment,High fees surprise,28.2,1,52.5,0,4,0,Visited - No Action,1,0,1,1.0,0,,,20.1,3.9
+U1072,S20072,2025-05-31,0,Ahmedabad,Direct,162,6,Policy Benefit,No pickup confirmation,48.4,0,77.9,1,1,1,RC Cancelled / In Progress,1,0,1,0.0,1,4.0,Good support and clear instructions.,26.9,3.7
+U1073,S20073,2025-08-07,1,Pune,Organic Search,144,7,Documents,Scared by social posts,20.5,0,58.7,0,2,0,Inquiry Only,1,1,0,,0,,,25.2,
+U1074,S20074,2025-10-27,1,Ahmedabad,Paid Ad,61,6,RC Cancellation,No pickup confirmation,36.3,0,57.9,0,2,0,Visited - No Action,1,0,0,,1,2.0,Misleading social posts caused doubt.,24.3,
+U1075,S20075,2025-09-10,0,Bengaluru,Organic Search,29,3,RC Cancellation,Booking failed at payment,6.9,0,40.7,0,1,0,Visited - No Action,1,0,0,,0,,,15.0,
+U1076,S20076,2025-08-08,1,Mumbai,Social Media,124,3,Payment,High fees surprise,51.9,1,58.4,0,3,0,Visited - No Action,1,0,1,1.0,1,3.0,"Confusing portal, couldn't complete booking.",20.4,3.8
+U1077,S20077,2025-06-13,0,Jaipur,Social Media,65,6,Policy Benefit,High fees surprise,33.7,1,41.1,0,2,0,Abandoned During Booking,1,0,1,0.0,0,,,24.0,1.4
+U1078,S20078,2025-07-20,0,Hyderabad,Social Media,17,4,Payment,Scared by social posts,37.2,0,73.9,0,4,0,Abandoned During Booking,0,0,1,0.0,0,,,7.5,3.8
+U1079,S20079,2025-05-19,0,Ahmedabad,Direct,276,8,Scrapping Details,Booking failed at payment,53.1,0,63.4,1,1,0,Booked - RC Pending,0,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",18.4,
+U1080,S20080,2025-09-02,1,Ahmedabad,Email,141,4,Process,RC cancellation confusion,23.5,0,74.5,1,1,1,RC Cancelled / In Progress,0,0,0,,0,,,28.7,
+U1081,S20081,2025-06-11,1,Pune,Organic Search,137,6,Process,Policy benefits unclear,15.2,0,62.9,1,1,1,RC Cancelled / In Progress,0,0,0,,1,5.0,Very satisfied with cancellation help.,8.7,
+U1082,S20082,2025-06-06,1,Chennai,Organic Search,207,5,Policy Benefit,Payment timeline unclear,16.3,0,58.9,1,1,0,Booked - RC Pending,1,0,0,,0,,,37.9,
+U1083,S20083,2025-07-05,0,Delhi,Organic Search,90,1,Booking Help,Booking failed at payment,25.1,0,76.0,0,1,0,Visited - No Action,1,0,1,1.0,1,3.0,"Confusing portal, couldn't complete booking.",39.2,2.9
+U1084,S20084,2025-10-14,1,Lucknow,Organic Search,202,6,Booking Help,High fees surprise,26.0,0,70.6,0,1,0,Visited - No Action,0,0,0,,1,4.0,Claimed benefits received quickly.,9.1,
+U1085,S20085,2025-01-02,1,Lucknow,Direct,82,2,Process,Policy benefits unclear,26.1,0,59.2,0,2,0,Visited - No Action,1,0,0,,0,,,40.3,
+U1086,S20086,2025-08-17,1,Lucknow,Direct,8,4,Process,High fees surprise,19.3,0,60.3,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,22.3,
+U1087,S20087,2025-06-15,1,Lucknow,Direct,62,2,Booking Help,Scared by social posts,41.8,0,55.2,0,3,0,Visited - No Action,1,0,0,,0,,,29.0,
+U1088,S20088,2025-07-20,0,Kolkata,Organic Search,82,3,Documents,RC cancellation confusion,16.5,1,46.8,1,1,1,RC Cancelled / In Progress,1,0,0,,1,3.0,Misleading social posts caused doubt.,18.0,
+U1089,S20089,2025-05-17,0,Hyderabad,Paid Ad,152,6,Booking Help,Unclear paperwork required,33.6,0,64.4,1,2,1,RC Cancelled / In Progress,1,0,0,,1,5.0,Claimed benefits received quickly.,35.1,
+U1090,S20090,2024-12-21,1,Chennai,Social Media,13,1,Payment,High fees surprise,8.6,0,38.5,1,1,0,Booked - RC Pending,1,0,0,,0,,,28.9,
+U1091,S20091,2025-04-16,0,Delhi,Organic Search,18,6,Documents,RC cancellation confusion,30.9,0,56.0,0,2,0,Inquiry Only,0,0,1,1.0,0,,,14.2,4.5
+U1092,S20092,2024-11-25,1,Delhi,Social Media,36,2,Payment,No pickup confirmation,31.7,1,52.8,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",10.0,
+U1093,S20093,2025-09-07,1,Pune,Email,37,3,Process,High fees surprise,16.6,0,71.2,0,2,0,Inquiry Only,0,0,1,1.0,1,2.0,"Took too long to cancel RC, support unhelpful.",6.5,3.1
+U1094,S20094,2025-01-14,1,Jaipur,Paid Ad,158,6,Documents,Policy benefits unclear,36.8,0,68.6,1,1,0,Booked - RC Pending,1,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",26.3,
+U1095,S20095,2025-10-21,1,Ahmedabad,Direct,34,4,Payment,RC cancellation confusion,47.1,0,65.7,0,1,0,Visited - No Action,0,0,1,1.0,1,1.0,"Took too long to cancel RC, support unhelpful.",30.9,4.9
+U1096,S20096,2025-10-03,1,Ahmedabad,Social Media,120,3,Payment,Booking failed at payment,29.2,1,33.2,0,1,0,Visited - No Action,1,0,0,,1,1.0,"Confusing portal, couldn't complete booking.",31.8,
+U1097,S20097,2024-11-19,1,Chennai,Organic Search,81,4,Documents,RC cancellation confusion,36.5,0,79.6,0,1,0,Visited - No Action,1,0,0,,1,2.0,Misleading social posts caused doubt.,22.6,
+U1098,S20098,2025-10-20,1,Kolkata,Social Media,102,2,Policy Benefit,Booking failed at payment,54.4,0,80.8,0,2,0,Visited - No Action,1,1,0,,0,,,10.1,
+U1099,S20099,2025-03-19,1,Bengaluru,Paid Ad,218,5,Scrapping Details,Booking failed at payment,18.6,0,56.7,0,2,0,Visited - No Action,1,0,1,0.0,0,,,15.8,3.6
+U1100,S20100,2025-03-26,1,Mumbai,Organic Search,62,7,Booking Help,Unclear paperwork required,24.4,0,57.7,0,2,0,Inquiry Only,1,1,1,0.0,1,4.0,Claimed benefits received quickly.,37.8,2.9
+U1101,S20101,2025-01-12,1,Chennai,Social Media,176,6,RC Cancellation,Policy benefits unclear,27.9,1,49.3,0,1,0,Inquiry Only,1,0,0,,1,3.0,Payment failed and no response.,18.2,
+U1102,S20102,2025-03-29,1,Bengaluru,Referral,65,5,Payment,Payment timeline unclear,45.8,0,78.1,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",25.7,
+U1103,S20103,2025-01-30,1,Mumbai,Paid Ad,52,3,Booking Help,Policy benefits unclear,11.7,0,48.7,0,2,0,Inquiry Only,1,0,0,,0,,,11.1,
+U1104,S20104,2025-04-22,0,Delhi,Social Media,382,9,Scrapping Details,Scared by social posts,23.8,1,32.8,0,1,0,Visited - No Action,0,0,1,1.0,0,,,28.0,1.0
+U1105,S20105,2025-08-26,0,Kolkata,Referral,24,2,RC Cancellation,High fees surprise,42.3,1,42.4,0,2,0,Inquiry Only,0,0,0,,0,,,18.5,
+U1106,S20106,2025-07-29,0,Chennai,Referral,11,1,Booking Help,Policy benefits unclear,34.0,0,63.3,0,3,0,Visited - No Action,1,0,0,,0,,,36.6,
+U1107,S20107,2025-06-29,0,Lucknow,Direct,176,5,Process,High fees surprise,51.4,0,70.2,0,4,0,Visited - No Action,1,0,0,,0,,,33.3,
+U1108,S20108,2024-12-21,1,Delhi,Organic Search,8,1,RC Cancellation,High fees surprise,34.1,0,80.0,0,2,0,Inquiry Only,0,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",18.1,
+U1109,S20109,2024-12-08,1,Bengaluru,Email,217,10,Scrapping Details,High fees surprise,30.9,0,61.4,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,Good support and clear instructions.,22.5,
+U1110,S20110,2025-03-25,1,Chennai,Organic Search,68,4,Booking Help,Unclear paperwork required,37.2,1,38.6,0,1,0,Visited - No Action,1,0,1,1.0,0,,,17.4,1.9
+U1111,S20111,2025-05-30,1,Chennai,Social Media,296,5,Payment,Payment timeline unclear,31.1,0,56.0,0,2,0,Inquiry Only,1,0,1,1.0,1,3.0,Misleading social posts caused doubt.,7.0,2.8
+U1112,S20112,2025-10-04,1,Pune,Organic Search,153,8,RC Cancellation,Booking failed at payment,38.7,0,67.9,1,2,0,Booked - RC Pending,1,0,0,,0,,,13.7,
+U1113,S20113,2025-08-05,1,Hyderabad,Social Media,113,3,Process,Policy benefits unclear,16.9,0,43.9,0,1,0,Inquiry Only,1,0,1,1.0,0,,,26.4,2.8
+U1114,S20114,2024-12-13,1,Delhi,Paid Ad,357,9,Documents,Scared by social posts,17.4,0,58.2,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,27.9,
+U1115,S20115,2024-12-28,0,Chennai,Social Media,60,3,Payment,Policy benefits unclear,28.1,0,53.4,0,2,0,Abandoned During Booking,1,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",25.8,
+U1116,S20116,2025-01-11,0,Ahmedabad,Paid Ad,369,9,Process,Booking failed at payment,28.3,0,73.4,1,1,0,Booked - RC Pending,1,0,0,,0,,,20.4,
+U1117,S20117,2025-06-14,1,Ahmedabad,Organic Search,17,1,Process,RC cancellation confusion,17.3,0,59.6,0,1,0,Abandoned During Booking,0,0,0,,0,,,35.2,
+U1118,S20118,2025-08-30,1,Hyderabad,Social Media,79,3,RC Cancellation,High fees surprise,34.9,1,64.4,0,3,0,Visited - No Action,1,0,1,1.0,0,,,24.8,3.1
+U1119,S20119,2025-02-17,1,Chennai,Referral,37,3,Booking Help,RC cancellation confusion,11.2,0,53.8,1,2,1,RC Cancelled / In Progress,1,0,0,,0,,,32.4,
+U1120,S20120,2025-05-01,0,Lucknow,Email,93,5,Documents,Scared by social posts,67.2,0,58.5,1,1,1,RC Cancelled / In Progress,1,1,0,,0,,,2.7,
+U1121,S20121,2025-11-05,0,Hyderabad,Organic Search,21,4,Payment,RC cancellation confusion,47.1,1,65.2,0,1,0,Abandoned During Booking,1,1,1,1.0,1,4.0,Good support and clear instructions.,0.0,2.9
+U1122,S20122,2025-06-12,1,Hyderabad,Direct,221,8,Payment,RC cancellation confusion,8.3,1,38.2,0,1,0,Inquiry Only,1,0,0,,0,,,27.4,
+U1123,S20123,2024-12-15,1,Bengaluru,Direct,224,4,Booking Help,High fees surprise,24.2,0,67.4,0,2,0,Inquiry Only,1,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",6.9,
+U1124,S20124,2025-06-25,1,Bengaluru,Paid Ad,372,9,Documents,Booking failed at payment,5.7,0,44.8,0,1,0,Visited - No Action,1,0,1,0.0,1,3.0,"Took too long to cancel RC, support unhelpful.",21.5,3.2
+U1125,S20125,2025-02-19,1,Jaipur,Organic Search,20,3,RC Cancellation,Booking failed at payment,35.3,0,67.3,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,20.4,
+U1126,S20126,2025-03-21,1,Delhi,Direct,117,4,Payment,Booking failed at payment,56.5,0,79.7,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,43.0,
+U1127,S20127,2025-07-25,1,Mumbai,Email,77,5,Documents,Policy benefits unclear,24.6,0,60.4,0,2,0,Abandoned During Booking,1,0,0,,1,1.0,Misleading social posts caused doubt.,28.8,
+U1128,S20128,2024-11-15,0,Hyderabad,Social Media,50,1,RC Cancellation,Payment timeline unclear,9.1,1,20.7,0,2,0,Visited - No Action,0,0,1,1.0,1,1.0,"Took too long to cancel RC, support unhelpful.",26.0,1.4
+U1129,S20129,2025-06-16,1,Bengaluru,Social Media,51,3,RC Cancellation,Policy benefits unclear,36.4,1,70.3,0,1,0,Abandoned During Booking,1,0,0,,1,4.0,Claimed benefits received quickly.,34.0,
+U1130,S20130,2025-07-23,1,Kolkata,Social Media,63,6,Scrapping Details,RC cancellation confusion,13.2,0,63.3,0,1,0,Visited - No Action,1,0,0,,0,,,28.4,
+U1131,S20131,2025-11-04,0,Jaipur,Organic Search,146,8,Payment,Payment timeline unclear,16.0,0,61.4,0,2,0,Inquiry Only,1,1,0,,1,2.0,Payment failed and no response.,18.5,
+U1132,S20132,2025-08-20,0,Chennai,Direct,109,7,Booking Help,No pickup confirmation,35.9,0,78.5,0,2,0,Visited - No Action,1,0,1,1.0,1,3.0,Misleading social posts caused doubt.,36.9,3.9
+U1133,S20133,2025-06-05,0,Delhi,Direct,73,8,Policy Benefit,Policy benefits unclear,12.7,0,61.5,0,1,0,Visited - No Action,0,0,1,0.0,1,4.0,Claimed benefits received quickly.,10.7,4.1
+U1134,S20134,2024-11-25,1,Chennai,Organic Search,9,3,Payment,Policy benefits unclear,14.3,0,51.7,0,1,0,Visited - No Action,1,0,0,,0,,,27.9,
+U1135,S20135,2025-10-22,1,Jaipur,Referral,9,2,Scrapping Details,High fees surprise,30.0,0,75.0,0,4,0,Visited - No Action,1,0,0,,0,,,5.4,
+U1136,S20136,2024-12-22,1,Pune,Paid Ad,0,1,Process,Booking failed at payment,29.1,0,71.4,1,1,0,Booked - RC Pending,1,0,0,,1,5.0,Good support and clear instructions.,26.4,
+U1137,S20137,2025-05-08,1,Ahmedabad,Email,411,7,Process,Booking failed at payment,12.4,0,51.1,0,4,0,Visited - No Action,1,1,0,,0,,,26.3,
+U1138,S20138,2025-01-12,1,Delhi,Social Media,0,5,RC Cancellation,Payment timeline unclear,13.4,1,43.0,0,3,0,Visited - No Action,1,0,0,,1,2.0,Misleading social posts caused doubt.,44.1,
+U1139,S20139,2025-10-28,1,Ahmedabad,Organic Search,13,2,Policy Benefit,Policy benefits unclear,7.8,0,52.0,0,1,0,Inquiry Only,1,1,1,1.0,0,,,5.2,2.0
+U1140,S20140,2025-06-29,1,Kolkata,Paid Ad,45,3,Scrapping Details,Booking failed at payment,17.0,0,60.2,0,2,0,Abandoned During Booking,1,0,0,,0,,,16.8,
+U1141,S20141,2025-07-09,1,Chennai,Social Media,197,5,Payment,Policy benefits unclear,8.6,1,39.1,0,1,0,Inquiry Only,0,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",33.9,
+U1142,S20142,2025-01-01,1,Pune,Organic Search,392,11,Process,RC cancellation confusion,22.4,0,72.1,1,1,0,Booked - RC Pending,1,0,0,,1,5.0,Good support and clear instructions.,28.0,
+U1143,S20143,2025-02-14,1,Kolkata,Social Media,187,4,Process,No pickup confirmation,20.8,0,55.2,0,1,0,Visited - No Action,1,0,1,1.0,0,,,26.2,1.9
+U1144,S20144,2025-06-20,1,Mumbai,Social Media,140,5,Payment,Booking failed at payment,14.6,1,40.2,0,2,0,Visited - No Action,0,1,0,,1,2.0,Payment failed and no response.,12.5,
+U1145,S20145,2025-06-29,1,Chennai,Direct,88,5,Scrapping Details,Unclear paperwork required,20.8,0,76.5,1,1,1,RC Cancelled / In Progress,0,0,0,,0,,,16.9,
+U1146,S20146,2025-07-05,1,Jaipur,Organic Search,10,3,Documents,No pickup confirmation,53.9,0,75.5,1,1,1,RC Cancelled / In Progress,1,1,1,1.0,1,5.0,Good support and clear instructions.,38.9,3.5
+U1147,S20147,2025-04-02,1,Pune,Social Media,380,13,RC Cancellation,Booking failed at payment,14.9,0,59.0,0,3,0,Visited - No Action,1,0,0,,1,1.0,"Took too long to cancel RC, support unhelpful.",23.4,
+U1148,S20148,2025-04-30,1,Delhi,Organic Search,170,8,Payment,Unclear paperwork required,3.5,1,47.9,0,1,0,Abandoned During Booking,0,0,0,,0,,,28.5,
+U1149,S20149,2024-12-09,1,Pune,Direct,122,5,Documents,Unclear paperwork required,39.3,1,54.7,0,1,0,Abandoned During Booking,1,0,0,,0,,,22.6,
+U1150,S20150,2024-12-16,1,Chennai,Organic Search,170,7,RC Cancellation,Booking failed at payment,26.7,0,51.6,0,1,0,Visited - No Action,1,0,0,,0,,,9.8,
+U1151,S20151,2024-11-23,1,Bengaluru,Email,154,5,Policy Benefit,No pickup confirmation,38.5,0,62.9,0,1,0,Visited - No Action,0,0,1,1.0,1,4.0,Very satisfied with cancellation help.,35.2,5.0
+U1152,S20152,2025-04-19,1,Kolkata,Direct,121,3,Booking Help,High fees surprise,9.5,0,60.3,0,1,0,Abandoned During Booking,1,0,1,0.0,0,,,30.0,2.0
+U1153,S20153,2025-10-03,0,Pune,Social Media,472,9,RC Cancellation,Payment timeline unclear,42.9,0,74.8,0,4,0,Abandoned During Booking,1,1,1,0.0,0,,,51.7,5.0
+U1154,S20154,2025-05-16,1,Ahmedabad,Social Media,280,5,Policy Benefit,Unclear paperwork required,32.7,0,67.7,0,1,0,Abandoned During Booking,1,0,1,0.0,0,,,11.8,2.4
+U1155,S20155,2025-07-11,1,Kolkata,Organic Search,124,3,Booking Help,Booking failed at payment,45.5,0,90.0,1,1,0,Booked - RC Pending,1,0,0,,0,,,33.9,
+U1156,S20156,2025-02-04,0,Ahmedabad,Paid Ad,141,2,Process,High fees surprise,49.0,0,69.6,1,1,1,RC Cancelled / In Progress,0,0,0,,1,4.0,Claimed benefits received quickly.,8.3,
+U1157,S20157,2025-08-21,1,Pune,Referral,6,4,Process,High fees surprise,17.6,0,58.2,0,2,0,Abandoned During Booking,1,0,0,,0,,,25.9,
+U1158,S20158,2025-01-15,0,Bengaluru,Email,133,5,Process,High fees surprise,33.0,0,50.8,0,3,0,Visited - No Action,0,0,1,0.0,0,,,35.7,2.9
+U1159,S20159,2025-04-29,1,Kolkata,Organic Search,5,1,RC Cancellation,RC cancellation confusion,31.8,0,75.2,1,1,1,RC Cancelled / In Progress,1,0,0,,1,4.0,Good support and clear instructions.,0.0,
+U1160,S20160,2024-12-25,1,Jaipur,Social Media,106,4,Documents,No pickup confirmation,37.0,0,62.1,0,2,0,Visited - No Action,1,0,0,,0,,,21.5,
+U1161,S20161,2025-01-11,1,Kolkata,Direct,881,16,Booking Help,Unclear paperwork required,9.5,0,63.2,1,1,0,Booked - RC Pending,1,0,0,,1,3.0,Misleading social posts caused doubt.,17.2,
+U1162,S20162,2025-03-24,0,Delhi,Social Media,97,4,Process,Booking failed at payment,2.6,0,58.9,0,3,0,Visited - No Action,0,0,1,1.0,1,1.0,"Confusing portal, couldn't complete booking.",15.6,2.4
+U1163,S20163,2025-08-21,1,Pune,Organic Search,76,7,Scrapping Details,High fees surprise,34.3,1,65.9,0,2,0,Visited - No Action,0,0,0,,0,,,28.6,
+U1164,S20164,2024-12-08,0,Mumbai,Organic Search,45,2,Payment,Payment timeline unclear,2.8,0,56.6,0,1,0,Visited - No Action,1,0,1,0.0,1,4.0,Good support and clear instructions.,37.4,3.6
+U1165,S20165,2025-02-26,1,Chennai,Paid Ad,15,4,Booking Help,Payment timeline unclear,47.7,0,71.0,0,2,0,Inquiry Only,1,1,1,0.0,1,4.0,"Smooth scrapping process, pickup on time.",22.4,2.9
+U1166,S20166,2024-12-24,0,Hyderabad,Referral,157,4,Booking Help,Scared by social posts,13.7,0,60.5,0,2,0,Visited - No Action,1,0,0,,0,,,26.5,
+U1167,S20167,2025-10-16,1,Lucknow,Social Media,25,4,Documents,High fees surprise,16.5,1,32.2,0,2,0,Visited - No Action,0,0,1,1.0,0,,,25.4,2.8
+U1168,S20168,2025-08-23,0,Mumbai,Social Media,14,4,Policy Benefit,Payment timeline unclear,29.9,0,67.5,0,3,0,Visited - No Action,1,0,0,,0,,,24.0,
+U1169,S20169,2025-10-07,1,Ahmedabad,Email,65,4,Documents,Unclear paperwork required,27.2,0,62.0,0,2,0,Visited - No Action,1,1,1,1.0,0,,,10.9,4.2
+U1170,S20170,2025-03-18,1,Jaipur,Social Media,190,4,Process,No pickup confirmation,29.2,1,44.0,1,1,0,Booked - RC Pending,1,0,1,1.0,1,3.0,Misleading social posts caused doubt.,37.3,4.3
+U1171,S20171,2025-10-24,1,Jaipur,Referral,164,7,Payment,No pickup confirmation,17.0,0,51.3,0,1,0,Visited - No Action,1,1,1,1.0,0,,,27.5,2.8
+U1172,S20172,2025-06-29,1,Lucknow,Social Media,6,4,Payment,Booking failed at payment,53.8,0,79.3,1,1,0,Booked - RC Pending,1,0,0,,0,,,28.7,
+U1173,S20173,2025-05-19,1,Bengaluru,Organic Search,72,5,Scrapping Details,Payment timeline unclear,15.9,0,64.5,1,3,0,Booked - RC Pending,1,1,0,,1,5.0,Very satisfied with cancellation help.,14.3,
+U1174,S20174,2025-06-23,1,Delhi,Email,88,3,Scrapping Details,Policy benefits unclear,29.4,0,51.5,0,4,0,Abandoned During Booking,0,0,0,,0,,,18.5,
+U1175,S20175,2025-08-20,1,Chennai,Social Media,124,7,Process,Payment timeline unclear,13.9,1,31.4,0,3,0,Abandoned During Booking,1,0,0,,1,1.0,Misleading social posts caused doubt.,21.9,
+U1176,S20176,2025-03-11,1,Mumbai,Organic Search,126,3,Payment,Scared by social posts,6.6,1,34.6,0,2,0,Visited - No Action,1,1,0,,1,2.0,"Confusing portal, couldn't complete booking.",5.6,
+U1177,S20177,2025-03-06,0,Hyderabad,Paid Ad,54,3,Documents,Policy benefits unclear,40.5,0,51.5,1,1,0,Booked - RC Pending,1,0,0,,0,,,3.7,
+U1178,S20178,2025-07-01,0,Kolkata,Organic Search,98,3,RC Cancellation,Scared by social posts,40.4,0,84.1,0,2,0,Inquiry Only,1,0,1,1.0,0,,,16.8,4.7
+U1179,S20179,2025-07-27,1,Lucknow,Social Media,78,3,Documents,High fees surprise,23.6,0,56.1,1,1,1,RC Cancelled / In Progress,0,0,0,,1,4.0,Good support and clear instructions.,30.3,
+U1180,S20180,2025-11-04,0,Bengaluru,Referral,259,5,RC Cancellation,High fees surprise,22.4,0,53.7,0,3,0,Visited - No Action,1,1,1,0.0,1,3.0,Misleading social posts caused doubt.,16.2,3.8
+U1181,S20181,2025-05-27,0,Jaipur,Email,90,4,Process,Booking failed at payment,8.4,0,52.5,0,2,0,Inquiry Only,1,0,0,,0,,,11.8,
+U1182,S20182,2025-03-27,1,Hyderabad,Email,69,4,Payment,Scared by social posts,40.7,0,71.4,0,2,0,Visited - No Action,1,0,1,0.0,1,3.0,Payment failed and no response.,14.2,3.0
+U1183,S20183,2025-09-24,1,Jaipur,Organic Search,62,4,Scrapping Details,Booking failed at payment,14.3,1,31.1,0,1,0,Visited - No Action,1,0,1,1.0,1,1.0,"Took too long to cancel RC, support unhelpful.",18.5,3.5
+U1184,S20184,2025-04-24,1,Pune,Social Media,101,4,Booking Help,Unclear paperwork required,34.2,1,54.9,0,2,0,Abandoned During Booking,1,1,1,1.0,0,,,19.8,2.6
+U1185,S20185,2025-06-23,1,Lucknow,Organic Search,195,3,Scrapping Details,Payment timeline unclear,41.9,0,74.1,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,50.0,
+U1186,S20186,2025-09-13,1,Bengaluru,Referral,92,7,Policy Benefit,Policy benefits unclear,22.4,0,54.5,0,1,0,Visited - No Action,1,0,0,,0,,,36.7,
+U1187,S20187,2025-07-02,1,Kolkata,Paid Ad,130,4,Booking Help,Policy benefits unclear,18.3,0,55.0,0,3,0,Visited - No Action,0,0,0,,0,,,36.3,
+U1188,S20188,2025-05-01,0,Ahmedabad,Social Media,160,5,RC Cancellation,Booking failed at payment,36.3,0,56.0,0,2,0,Visited - No Action,1,0,1,0.0,0,,,38.0,4.4
+U1189,S20189,2025-04-11,0,Bengaluru,Direct,88,5,Documents,Payment timeline unclear,21.2,0,50.6,0,4,0,Visited - No Action,1,0,1,0.0,0,,,12.0,2.0
+U1190,S20190,2025-09-21,1,Chennai,Social Media,66,3,Documents,No pickup confirmation,28.1,0,67.2,1,1,1,RC Cancelled / In Progress,0,0,0,,1,5.0,Very satisfied with cancellation help.,9.3,
+U1191,S20191,2025-04-19,1,Kolkata,Paid Ad,251,8,Scrapping Details,Policy benefits unclear,19.8,1,33.3,0,2,0,Visited - No Action,1,0,0,,0,,,10.7,
+U1192,S20192,2025-02-14,1,Mumbai,Email,64,3,Documents,No pickup confirmation,21.9,0,75.4,0,1,0,Abandoned During Booking,1,0,1,1.0,0,,,40.0,1.8
+U1193,S20193,2025-07-01,1,Bengaluru,Email,74,6,Scrapping Details,Payment timeline unclear,55.0,0,78.1,0,1,0,Inquiry Only,1,0,0,,1,5.0,Very satisfied with cancellation help.,17.4,
+U1194,S20194,2025-05-09,1,Kolkata,Paid Ad,556,13,Scrapping Details,No pickup confirmation,37.0,1,37.7,0,1,0,Inquiry Only,1,0,0,,1,1.0,Payment failed and no response.,9.0,
+U1195,S20195,2025-03-03,0,Mumbai,Social Media,0,2,Documents,Unclear paperwork required,23.0,0,52.4,0,1,0,Visited - No Action,1,0,1,0.0,0,,,18.8,3.2
+U1196,S20196,2025-09-24,1,Bengaluru,Email,24,4,Policy Benefit,Scared by social posts,19.1,0,68.0,1,1,0,Booked - RC Pending,1,0,0,,1,3.0,Misleading social posts caused doubt.,21.1,
+U1197,S20197,2025-01-01,0,Hyderabad,Organic Search,58,5,Process,High fees surprise,10.3,0,54.5,0,1,0,Visited - No Action,0,0,1,0.0,1,5.0,Good support and clear instructions.,27.2,3.6
+U1198,S20198,2025-08-05,0,Ahmedabad,Social Media,323,7,Documents,High fees surprise,23.4,1,49.6,0,1,0,Visited - No Action,1,0,0,,0,,,27.0,
+U1199,S20199,2025-09-01,1,Hyderabad,Organic Search,8,1,RC Cancellation,Booking failed at payment,3.0,0,48.6,0,2,0,Visited - No Action,1,0,0,,0,,,14.1,
+U1200,S20200,2025-03-03,0,Chennai,Social Media,1,4,Payment,Unclear paperwork required,38.5,0,64.8,0,1,0,Inquiry Only,1,0,0,,0,,,32.2,
+U1201,S20201,2025-02-19,1,Kolkata,Organic Search,6,1,Scrapping Details,Policy benefits unclear,16.9,0,67.4,1,1,0,Booked - RC Pending,1,0,0,,1,5.0,Good support and clear instructions.,16.3,
+U1202,S20202,2025-03-03,1,Mumbai,Social Media,11,3,Policy Benefit,Booking failed at payment,48.1,1,47.2,0,3,0,Visited - No Action,1,0,0,,1,3.0,Misleading social posts caused doubt.,22.1,
+U1203,S20203,2025-01-30,1,Pune,Organic Search,4,4,Scrapping Details,Booking failed at payment,19.8,1,43.8,0,2,0,Abandoned During Booking,1,0,0,,0,,,32.2,
+U1204,S20204,2025-05-16,0,Bengaluru,Social Media,78,2,RC Cancellation,High fees surprise,39.2,0,67.9,0,4,0,Visited - No Action,1,0,1,0.0,1,2.0,"Took too long to cancel RC, support unhelpful.",16.3,2.5
+U1205,S20205,2025-03-03,1,Pune,Email,104,4,Scrapping Details,Payment timeline unclear,29.3,0,71.7,0,2,0,Visited - No Action,0,0,1,1.0,0,,,17.2,4.3
+U1206,S20206,2024-11-12,0,Bengaluru,Referral,38,2,RC Cancellation,Policy benefits unclear,28.6,0,78.8,1,2,0,Booked - RC Pending,1,0,1,1.0,1,5.0,Very satisfied with cancellation help.,31.1,5.0
+U1207,S20207,2025-03-20,0,Chennai,Referral,60,3,Scrapping Details,Booking failed at payment,2.1,0,47.9,0,1,0,Visited - No Action,0,0,0,,0,,,13.7,
+U1208,S20208,2025-06-18,1,Pune,Social Media,11,3,Documents,Policy benefits unclear,40.0,0,65.6,0,3,0,Visited - No Action,0,0,1,0.0,0,,,19.4,1.3
+U1209,S20209,2025-01-03,0,Mumbai,Organic Search,49,1,Payment,Scared by social posts,45.9,0,78.3,1,1,0,Booked - RC Pending,1,0,0,,1,5.0,Claimed benefits received quickly.,30.7,
+U1210,S20210,2025-10-19,1,Delhi,Organic Search,88,6,Documents,Payment timeline unclear,19.0,0,50.8,1,3,0,Booked - RC Pending,0,0,1,1.0,0,,,48.6,2.7
+U1211,S20211,2025-06-22,1,Hyderabad,Email,158,9,Scrapping Details,Policy benefits unclear,31.3,0,78.6,0,1,0,Visited - No Action,0,0,0,,1,2.0,Payment failed and no response.,31.3,
+U1212,S20212,2025-06-23,1,Mumbai,Paid Ad,0,1,RC Cancellation,No pickup confirmation,23.4,0,73.3,1,1,0,Booked - RC Pending,1,1,1,0.0,1,5.0,Good support and clear instructions.,29.7,2.9
+U1213,S20213,2025-03-16,1,Jaipur,Organic Search,75,2,Process,Booking failed at payment,30.5,0,57.3,0,2,0,Visited - No Action,0,1,1,1.0,0,,,30.4,3.1
+U1214,S20214,2025-03-20,0,Lucknow,Direct,42,1,Policy Benefit,No pickup confirmation,5.3,1,20.0,0,1,0,Visited - No Action,1,0,0,,1,1.0,"Took too long to cancel RC, support unhelpful.",11.1,
+U1215,S20215,2025-01-02,1,Chennai,Paid Ad,229,6,Scrapping Details,Payment timeline unclear,38.1,0,59.8,0,2,0,Inquiry Only,1,0,1,1.0,0,,,25.4,2.0
+U1216,S20216,2025-05-01,1,Ahmedabad,Paid Ad,150,5,Process,Unclear paperwork required,27.8,0,54.7,0,1,0,Inquiry Only,0,1,0,,1,5.0,"Smooth scrapping process, pickup on time.",23.6,
+U1217,S20217,2025-06-16,0,Bengaluru,Email,106,7,Scrapping Details,No pickup confirmation,33.7,0,73.3,0,3,0,Visited - No Action,1,0,1,1.0,1,5.0,"Smooth scrapping process, pickup on time.",27.9,2.6
+U1218,S20218,2025-04-19,1,Mumbai,Referral,38,3,Policy Benefit,Booking failed at payment,26.9,0,75.8,0,1,0,Visited - No Action,1,0,1,1.0,1,2.0,"Confusing portal, couldn't complete booking.",25.4,4.3
+U1219,S20219,2025-05-27,1,Pune,Social Media,289,8,Documents,Booking failed at payment,27.8,0,70.2,0,1,0,Inquiry Only,1,0,0,,0,,,28.6,
+U1220,S20220,2025-07-15,1,Lucknow,Email,5,3,Documents,High fees surprise,35.3,1,45.8,0,2,0,Abandoned During Booking,0,0,0,,0,,,20.3,
+U1221,S20221,2025-09-30,0,Delhi,Direct,13,3,Scrapping Details,Payment timeline unclear,41.7,1,53.6,0,1,0,Inquiry Only,0,0,1,0.0,1,2.0,Payment failed and no response.,24.7,1.9
+U1222,S20222,2025-06-01,1,Jaipur,Direct,59,3,Policy Benefit,High fees surprise,24.3,1,35.2,0,1,0,Visited - No Action,1,1,0,,1,1.0,Payment failed and no response.,9.3,
+U1223,S20223,2025-05-13,0,Pune,Organic Search,15,1,Payment,Booking failed at payment,11.7,0,64.6,0,1,0,Inquiry Only,0,0,0,,0,,,20.2,
+U1224,S20224,2025-03-13,0,Hyderabad,Organic Search,375,7,Payment,Scared by social posts,16.4,0,61.7,1,2,1,RC Cancelled / In Progress,1,0,0,,0,,,40.7,
+U1225,S20225,2025-07-23,1,Delhi,Social Media,191,8,Scrapping Details,Booking failed at payment,29.4,1,50.9,0,4,0,Inquiry Only,1,0,1,1.0,0,,,27.8,2.7
+U1226,S20226,2025-08-31,1,Lucknow,Referral,35,3,Scrapping Details,High fees surprise,48.1,0,68.2,1,2,0,Booked - RC Pending,1,0,1,0.0,0,,,23.7,4.0
+U1227,S20227,2025-08-17,1,Kolkata,Social Media,106,4,Scrapping Details,High fees surprise,24.3,1,40.8,0,2,0,Visited - No Action,0,0,0,,0,,,46.8,
+U1228,S20228,2025-10-01,1,Kolkata,Organic Search,484,10,Documents,Payment timeline unclear,27.6,0,69.6,0,1,0,Abandoned During Booking,1,0,0,,1,4.0,Very satisfied with cancellation help.,7.7,
+U1229,S20229,2025-02-16,1,Lucknow,Organic Search,258,4,Documents,Unclear paperwork required,75.7,0,99.4,1,2,1,RC Cancelled / In Progress,1,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",10.7,
+U1230,S20230,2025-05-27,1,Kolkata,Referral,110,5,Process,Scared by social posts,70.4,0,80.3,0,2,0,Visited - No Action,0,0,1,0.0,1,4.0,Very satisfied with cancellation help.,44.6,3.9
+U1231,S20231,2025-07-08,1,Chennai,Organic Search,280,8,RC Cancellation,RC cancellation confusion,9.8,0,61.1,1,1,1,RC Cancelled / In Progress,0,0,1,1.0,0,,,24.6,5.0
+U1232,S20232,2025-04-03,1,Mumbai,Social Media,543,12,Documents,Booking failed at payment,40.9,0,64.8,0,1,0,Abandoned During Booking,1,0,0,,0,,,21.1,
+U1233,S20233,2025-02-15,1,Bengaluru,Organic Search,163,6,Policy Benefit,Unclear paperwork required,37.1,0,85.5,1,1,0,Booked - RC Pending,1,1,1,0.0,0,,,9.6,3.4
+U1234,S20234,2025-05-30,1,Mumbai,Organic Search,8,2,Payment,Payment timeline unclear,3.8,0,48.6,0,3,0,Inquiry Only,0,0,1,1.0,1,3.0,"Took too long to cancel RC, support unhelpful.",29.4,2.5
+U1235,S20235,2025-03-14,1,Jaipur,Direct,61,5,Payment,Policy benefits unclear,23.4,0,66.8,1,1,0,Booked - RC Pending,0,1,1,0.0,0,,,30.5,3.0
+U1236,S20236,2025-05-16,1,Mumbai,Direct,218,5,Scrapping Details,Unclear paperwork required,36.9,0,69.8,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,10.9,
+U1237,S20237,2025-10-02,1,Mumbai,Paid Ad,31,1,Process,Booking failed at payment,37.2,0,89.4,1,1,1,RC Cancelled / In Progress,0,1,1,1.0,0,,,22.3,3.2
+U1238,S20238,2025-10-25,1,Hyderabad,Organic Search,213,6,Scrapping Details,Unclear paperwork required,38.6,0,71.1,1,1,0,Booked - RC Pending,0,0,0,,1,4.0,Very satisfied with cancellation help.,20.0,
+U1239,S20239,2025-07-27,1,Bengaluru,Referral,15,5,Payment,No pickup confirmation,37.7,0,64.7,0,1,0,Inquiry Only,0,1,0,,0,,,27.1,
+U1240,S20240,2025-04-07,0,Mumbai,Organic Search,5,4,Payment,High fees surprise,21.8,0,66.0,1,2,0,Booked - RC Pending,0,1,0,,1,5.0,Claimed benefits received quickly.,10.6,
+U1241,S20241,2025-07-20,1,Bengaluru,Social Media,58,2,RC Cancellation,High fees surprise,3.5,1,36.7,0,1,0,Inquiry Only,1,0,1,1.0,0,,,39.0,1.0
+U1242,S20242,2025-10-22,0,Ahmedabad,Email,4,5,Booking Help,Booking failed at payment,12.4,0,54.9,0,1,0,Visited - No Action,1,0,1,1.0,0,,,35.0,4.0
+U1243,S20243,2025-04-06,1,Kolkata,Organic Search,378,10,Policy Benefit,No pickup confirmation,11.8,0,47.1,0,1,0,Inquiry Only,1,1,0,,1,2.0,"Confusing portal, couldn't complete booking.",19.6,
+U1244,S20244,2025-04-07,1,Pune,Email,209,9,RC Cancellation,Scared by social posts,10.3,0,50.9,0,1,0,Abandoned During Booking,1,1,0,,0,,,21.4,
+U1245,S20245,2025-10-28,0,Hyderabad,Organic Search,193,4,Scrapping Details,High fees surprise,45.1,0,79.6,0,1,0,Inquiry Only,0,1,0,,1,2.0,"Confusing portal, couldn't complete booking.",22.4,
+U1246,S20246,2025-05-28,1,Kolkata,Social Media,119,2,Booking Help,Payment timeline unclear,16.6,0,44.3,1,1,0,Booked - RC Pending,0,0,0,,0,,,14.7,
+U1247,S20247,2025-09-14,1,Bengaluru,Social Media,29,8,Payment,High fees surprise,19.3,1,37.7,0,2,0,Abandoned During Booking,1,0,0,,1,2.0,Misleading social posts caused doubt.,18.7,
+U1248,S20248,2025-03-18,1,Kolkata,Email,87,2,Process,RC cancellation confusion,30.0,0,73.0,0,2,0,Abandoned During Booking,1,1,0,,0,,,20.8,
+U1249,S20249,2024-12-19,1,Mumbai,Paid Ad,109,6,Process,Scared by social posts,6.9,0,52.7,0,1,0,Abandoned During Booking,1,0,1,0.0,0,,,43.4,2.4
+U1250,S20250,2025-10-14,1,Pune,Social Media,89,4,Payment,RC cancellation confusion,39.3,0,87.0,0,1,0,Inquiry Only,1,0,1,0.0,1,4.0,Claimed benefits received quickly.,35.4,2.5
+U1251,S20251,2025-11-05,1,Mumbai,Email,36,4,Documents,RC cancellation confusion,42.6,0,57.3,1,2,1,RC Cancelled / In Progress,1,0,0,,0,,,35.2,
+U1252,S20252,2025-03-19,0,Jaipur,Social Media,86,4,Booking Help,Payment timeline unclear,5.7,1,25.2,0,2,0,Inquiry Only,1,0,1,1.0,0,,,28.4,1.2
+U1253,S20253,2025-08-04,1,Mumbai,Social Media,81,2,Payment,No pickup confirmation,47.2,0,55.1,1,1,1,RC Cancelled / In Progress,1,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",10.6,
+U1254,S20254,2025-04-10,1,Pune,Paid Ad,673,12,Process,RC cancellation confusion,10.4,1,51.1,0,1,0,Visited - No Action,1,1,1,1.0,0,,,23.5,2.6
+U1255,S20255,2025-09-04,1,Delhi,Direct,273,7,Process,Scared by social posts,14.3,0,49.6,0,3,0,Inquiry Only,1,0,0,,0,,,35.6,
+U1256,S20256,2025-02-17,1,Ahmedabad,Organic Search,74,2,Booking Help,High fees surprise,45.6,0,56.9,1,1,1,RC Cancelled / In Progress,0,0,0,,0,,,8.9,
+U1257,S20257,2025-07-31,1,Bengaluru,Organic Search,117,5,Policy Benefit,Booking failed at payment,33.3,0,61.8,0,1,0,Visited - No Action,1,0,0,,0,,,31.6,
+U1258,S20258,2025-07-20,1,Ahmedabad,Social Media,165,2,Payment,Scared by social posts,45.7,1,41.7,0,1,0,Visited - No Action,1,0,0,,0,,,51.9,
+U1259,S20259,2025-04-03,1,Jaipur,Paid Ad,4,3,RC Cancellation,Unclear paperwork required,30.5,0,60.4,0,2,0,Visited - No Action,1,0,1,1.0,0,,,36.7,4.2
+U1260,S20260,2025-10-22,1,Ahmedabad,Email,270,9,Scrapping Details,High fees surprise,13.0,1,36.8,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,41.0,
+U1261,S20261,2025-03-02,1,Kolkata,Email,236,5,Payment,Payment timeline unclear,26.3,0,69.6,0,1,0,Abandoned During Booking,0,0,1,0.0,0,,,26.6,3.5
+U1262,S20262,2025-01-09,1,Lucknow,Direct,73,4,Policy Benefit,RC cancellation confusion,20.7,0,59.0,0,1,0,Abandoned During Booking,1,0,0,,1,5.0,Claimed benefits received quickly.,35.6,
+U1263,S20263,2024-11-12,0,Hyderabad,Referral,59,3,Booking Help,Booking failed at payment,44.8,0,72.6,0,2,0,Inquiry Only,0,0,0,,0,,,15.4,
+U1264,S20264,2025-09-10,1,Pune,Direct,38,1,Booking Help,RC cancellation confusion,48.9,0,69.8,0,1,0,Visited - No Action,1,1,0,,0,,,33.6,
+U1265,S20265,2025-07-22,1,Hyderabad,Organic Search,77,4,Process,Payment timeline unclear,21.4,0,48.6,1,1,1,RC Cancelled / In Progress,1,0,1,1.0,0,,,31.9,2.4
+U1266,S20266,2025-03-30,0,Pune,Direct,5,4,Policy Benefit,Scared by social posts,17.9,0,44.2,1,3,0,Booked - RC Pending,1,0,0,,0,,,27.5,
+U1267,S20267,2024-12-17,1,Bengaluru,Organic Search,229,5,Booking Help,Unclear paperwork required,22.1,1,38.1,0,1,0,Inquiry Only,0,1,1,0.0,1,1.0,"Took too long to cancel RC, support unhelpful.",39.8,3.2
+U1268,S20268,2025-04-19,0,Ahmedabad,Paid Ad,4,1,Documents,High fees surprise,45.9,0,73.6,1,2,1,RC Cancelled / In Progress,1,1,0,,0,,,17.5,
+U1269,S20269,2024-11-19,1,Bengaluru,Referral,47,5,Payment,Scared by social posts,42.4,0,67.7,0,2,0,Inquiry Only,0,0,0,,0,,,21.8,
+U1270,S20270,2025-07-01,0,Mumbai,Social Media,321,9,Process,Unclear paperwork required,17.8,0,44.4,0,1,0,Visited - No Action,1,0,0,,0,,,25.1,
+U1271,S20271,2025-02-17,1,Mumbai,Referral,159,5,RC Cancellation,Policy benefits unclear,50.4,0,76.8,0,1,0,Visited - No Action,1,0,0,,1,4.0,Good support and clear instructions.,11.6,
+U1272,S20272,2025-04-06,0,Hyderabad,Organic Search,39,3,Policy Benefit,RC cancellation confusion,18.5,0,72.3,1,1,1,RC Cancelled / In Progress,0,1,0,,1,5.0,Very satisfied with cancellation help.,26.7,
+U1273,S20273,2025-09-10,1,Chennai,Social Media,34,3,Process,High fees surprise,23.7,1,40.9,0,1,0,Visited - No Action,0,0,0,,0,,,3.4,
+U1274,S20274,2025-06-06,1,Chennai,Organic Search,0,4,Booking Help,High fees surprise,12.3,0,51.5,0,2,0,Inquiry Only,1,0,0,,0,,,36.6,
+U1275,S20275,2025-03-21,1,Lucknow,Social Media,142,5,Scrapping Details,Unclear paperwork required,33.7,1,46.4,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",24.6,
+U1276,S20276,2025-04-11,1,Chennai,Direct,6,4,Booking Help,Policy benefits unclear,29.8,0,56.1,0,2,0,Inquiry Only,1,0,1,1.0,1,3.0,Misleading social posts caused doubt.,17.7,3.3
+U1277,S20277,2025-01-03,0,Jaipur,Social Media,91,3,RC Cancellation,Booking failed at payment,7.7,1,24.5,0,1,0,Visited - No Action,1,0,1,1.0,1,1.0,Payment failed and no response.,14.0,1.2
+U1278,S20278,2025-03-10,0,Kolkata,Paid Ad,392,8,RC Cancellation,No pickup confirmation,27.1,0,67.2,1,1,1,RC Cancelled / In Progress,0,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",21.2,
+U1279,S20279,2025-04-20,1,Kolkata,Organic Search,13,2,RC Cancellation,Booking failed at payment,16.6,0,66.2,0,2,0,Abandoned During Booking,1,0,0,,1,5.0,Claimed benefits received quickly.,32.3,
+U1280,S20280,2025-03-06,0,Mumbai,Organic Search,269,7,RC Cancellation,High fees surprise,38.3,0,68.0,1,1,0,Booked - RC Pending,1,0,0,,0,,,30.6,
+U1281,S20281,2025-01-24,1,Chennai,Social Media,571,13,RC Cancellation,High fees surprise,28.2,0,48.3,1,1,0,Booked - RC Pending,0,0,0,,0,,,15.5,
+U1282,S20282,2025-03-03,1,Lucknow,Email,7,5,Documents,Payment timeline unclear,28.0,1,46.8,0,1,0,Visited - No Action,0,0,1,0.0,1,2.0,Payment failed and no response.,13.8,3.4
+U1283,S20283,2025-02-22,1,Pune,Organic Search,257,10,Payment,Unclear paperwork required,4.0,1,48.5,0,2,0,Visited - No Action,1,0,1,0.0,0,,,31.9,2.7
+U1284,S20284,2025-10-16,0,Mumbai,Direct,87,3,Policy Benefit,Policy benefits unclear,10.8,0,53.4,0,3,0,Visited - No Action,0,0,0,,1,3.0,Payment failed and no response.,15.3,
+U1285,S20285,2025-07-22,1,Bengaluru,Referral,284,6,Process,No pickup confirmation,48.3,0,72.7,0,2,0,Visited - No Action,1,1,0,,1,4.0,Claimed benefits received quickly.,24.7,
+U1286,S20286,2025-06-25,1,Chennai,Social Media,101,3,RC Cancellation,Booking failed at payment,39.0,0,62.5,0,1,0,Visited - No Action,1,0,0,,1,3.0,Payment failed and no response.,25.5,
+U1287,S20287,2025-03-02,0,Mumbai,Direct,130,7,Payment,Unclear paperwork required,19.7,0,63.7,1,1,0,Booked - RC Pending,0,0,0,,0,,,27.7,
+U1288,S20288,2025-02-17,1,Chennai,Referral,94,7,Booking Help,Scared by social posts,11.1,0,50.2,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",34.3,
+U1289,S20289,2025-04-12,1,Jaipur,Paid Ad,239,8,Payment,Payment timeline unclear,15.5,0,65.9,0,3,0,Visited - No Action,1,0,0,,0,,,8.8,
+U1290,S20290,2025-10-25,1,Lucknow,Paid Ad,158,2,RC Cancellation,Policy benefits unclear,13.8,0,51.6,1,1,1,RC Cancelled / In Progress,1,1,1,0.0,1,3.0,Misleading social posts caused doubt.,1.1,1.9
+U1291,S20291,2025-11-11,1,Hyderabad,Organic Search,88,1,Scrapping Details,Payment timeline unclear,28.5,0,67.0,0,1,0,Inquiry Only,0,1,1,1.0,1,3.0,"Took too long to cancel RC, support unhelpful.",17.2,3.0
+U1292,S20292,2025-10-14,1,Delhi,Email,243,6,Process,High fees surprise,15.1,0,57.2,0,1,0,Visited - No Action,1,0,1,0.0,1,3.0,"Confusing portal, couldn't complete booking.",45.6,2.3
+U1293,S20293,2025-05-23,1,Lucknow,Email,33,1,RC Cancellation,Payment timeline unclear,5.3,0,65.1,0,3,0,Inquiry Only,1,0,0,,0,,,48.3,
+U1294,S20294,2025-09-16,1,Chennai,Direct,20,5,Payment,No pickup confirmation,29.4,0,68.0,0,3,0,Inquiry Only,1,1,1,1.0,0,,,46.0,2.8
+U1295,S20295,2025-04-22,1,Bengaluru,Organic Search,20,4,Booking Help,High fees surprise,26.9,0,74.5,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,21.7,
+U1296,S20296,2025-06-06,1,Bengaluru,Social Media,48,4,Payment,Booking failed at payment,16.8,0,59.3,1,1,1,RC Cancelled / In Progress,1,0,1,0.0,1,5.0,"Smooth scrapping process, pickup on time.",2.6,3.2
+U1297,S20297,2025-04-28,0,Hyderabad,Organic Search,32,1,RC Cancellation,Booking failed at payment,3.4,1,30.3,0,2,0,Visited - No Action,0,0,0,,1,1.0,Misleading social posts caused doubt.,0.0,
+U1298,S20298,2025-04-20,1,Ahmedabad,Organic Search,319,8,Policy Benefit,Scared by social posts,39.6,0,69.5,0,1,0,Inquiry Only,1,0,1,1.0,1,5.0,Claimed benefits received quickly.,16.6,2.4
+U1299,S20299,2025-01-17,1,Bengaluru,Social Media,13,3,Payment,High fees surprise,16.1,0,51.9,0,1,0,Visited - No Action,1,0,0,,1,4.0,Good support and clear instructions.,21.6,
+U1300,S20300,2025-08-26,1,Mumbai,Email,144,6,Policy Benefit,High fees surprise,42.5,0,75.5,0,1,0,Abandoned During Booking,1,0,1,1.0,0,,,39.6,3.5
+U1301,S20301,2025-08-14,1,Bengaluru,Email,25,1,RC Cancellation,Policy benefits unclear,13.5,1,31.2,0,1,0,Abandoned During Booking,1,0,1,1.0,1,3.0,"Confusing portal, couldn't complete booking.",34.4,2.0
+U1302,S20302,2025-09-10,1,Delhi,Direct,256,5,Payment,High fees surprise,0.8,0,51.3,0,2,0,Visited - No Action,0,1,1,1.0,1,4.0,Good support and clear instructions.,26.7,1.8
+U1303,S20303,2025-03-25,0,Hyderabad,Organic Search,390,10,Booking Help,No pickup confirmation,44.8,0,79.2,1,2,0,Booked - RC Pending,1,0,0,,0,,,13.3,
+U1304,S20304,2025-05-24,1,Mumbai,Paid Ad,75,4,Documents,Scared by social posts,15.4,0,70.4,1,1,1,RC Cancelled / In Progress,1,1,0,,0,,,12.5,
+U1305,S20305,2025-03-18,1,Chennai,Paid Ad,253,10,Documents,Policy benefits unclear,6.0,0,54.3,0,1,0,Abandoned During Booking,1,1,1,1.0,0,,,27.0,1.7
+U1306,S20306,2024-12-13,1,Lucknow,Direct,0,2,Policy Benefit,No pickup confirmation,31.0,0,72.4,0,2,0,Inquiry Only,1,0,1,0.0,1,4.0,"Smooth scrapping process, pickup on time.",32.4,3.1
+U1307,S20307,2025-05-05,1,Hyderabad,Referral,205,5,RC Cancellation,Payment timeline unclear,38.3,1,55.1,0,2,0,Abandoned During Booking,1,0,0,,0,,,28.7,
+U1308,S20308,2024-12-02,0,Delhi,Social Media,31,3,Policy Benefit,Booking failed at payment,13.2,0,53.5,1,1,0,Booked - RC Pending,0,0,1,0.0,1,4.0,"Smooth scrapping process, pickup on time.",11.6,5.0
+U1309,S20309,2025-07-06,1,Kolkata,Social Media,287,9,RC Cancellation,Scared by social posts,42.1,0,87.9,0,4,0,Inquiry Only,1,0,1,0.0,0,,,31.8,4.0
+U1310,S20310,2025-04-17,1,Delhi,Organic Search,0,5,RC Cancellation,RC cancellation confusion,59.0,0,74.9,1,2,1,RC Cancelled / In Progress,0,0,1,1.0,0,,,29.1,5.0
+U1311,S20311,2024-12-18,1,Pune,Paid Ad,97,4,Documents,Booking failed at payment,44.7,0,73.1,1,1,0,Booked - RC Pending,1,0,1,1.0,0,,,11.2,2.4
+U1312,S20312,2025-06-28,1,Pune,Social Media,169,6,Booking Help,Unclear paperwork required,39.4,1,61.3,0,1,0,Visited - No Action,1,0,1,0.0,1,2.0,"Took too long to cancel RC, support unhelpful.",14.6,2.1
+U1313,S20313,2025-11-10,0,Kolkata,Organic Search,35,6,Booking Help,Booking failed at payment,32.1,0,77.5,0,2,0,Abandoned During Booking,1,0,1,1.0,0,,,32.3,3.2
+U1314,S20314,2024-12-31,1,Jaipur,Social Media,25,1,Payment,Booking failed at payment,34.1,0,67.2,0,1,0,Visited - No Action,0,1,1,1.0,1,3.0,"Confusing portal, couldn't complete booking.",21.2,2.5
+U1315,S20315,2025-08-01,0,Bengaluru,Referral,10,4,Policy Benefit,High fees surprise,37.4,0,76.6,1,3,0,Booked - RC Pending,1,0,0,,0,,,43.1,
+U1316,S20316,2025-08-20,1,Lucknow,Social Media,47,2,Booking Help,No pickup confirmation,5.5,0,51.0,1,2,0,Booked - RC Pending,1,0,0,,0,,,30.0,
+U1317,S20317,2024-12-07,0,Ahmedabad,Organic Search,98,2,Scrapping Details,High fees surprise,21.5,0,56.8,0,3,0,Visited - No Action,1,0,0,,0,,,18.2,
+U1318,S20318,2025-06-24,1,Ahmedabad,Organic Search,14,6,Process,High fees surprise,72.3,0,76.4,1,1,1,RC Cancelled / In Progress,0,0,1,0.0,0,,,23.9,5.0
+U1319,S20319,2025-08-14,1,Lucknow,Social Media,56,4,Payment,RC cancellation confusion,21.8,0,66.7,1,1,0,Booked - RC Pending,1,0,0,,0,,,24.8,
+U1320,S20320,2025-08-23,1,Delhi,Paid Ad,1,2,Payment,RC cancellation confusion,7.8,0,60.5,0,2,0,Visited - No Action,1,0,1,1.0,1,2.0,Payment failed and no response.,15.3,4.0
+U1321,S20321,2025-02-15,0,Kolkata,Paid Ad,204,6,Documents,Scared by social posts,34.9,0,62.9,1,1,0,Booked - RC Pending,0,0,0,,0,,,13.0,
+U1322,S20322,2025-08-21,0,Kolkata,Social Media,16,7,Policy Benefit,High fees surprise,6.7,1,35.5,0,1,0,Visited - No Action,0,0,1,1.0,0,,,32.4,1.9
+U1323,S20323,2025-09-23,1,Chennai,Social Media,39,2,Scrapping Details,RC cancellation confusion,24.5,1,63.5,0,2,0,Inquiry Only,1,1,0,,0,,,34.1,
+U1324,S20324,2025-09-10,0,Hyderabad,Direct,2,2,Booking Help,Policy benefits unclear,27.3,1,52.8,1,1,1,RC Cancelled / In Progress,1,0,1,0.0,0,,,31.2,1.7
+U1325,S20325,2025-04-06,1,Mumbai,Paid Ad,67,4,Booking Help,Policy benefits unclear,40.7,0,63.1,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,42.2,
+U1326,S20326,2024-11-14,0,Pune,Referral,220,3,RC Cancellation,Scared by social posts,17.4,0,66.7,0,2,0,Inquiry Only,1,0,0,,1,3.0,Payment failed and no response.,17.5,
+U1327,S20327,2024-12-15,1,Ahmedabad,Paid Ad,59,4,Payment,Policy benefits unclear,2.5,1,24.1,0,1,0,Abandoned During Booking,0,0,0,,0,,,44.1,
+U1328,S20328,2025-05-21,0,Bengaluru,Organic Search,23,6,Policy Benefit,Scared by social posts,27.4,0,40.5,0,1,0,Visited - No Action,1,0,1,1.0,1,2.0,"Took too long to cancel RC, support unhelpful.",13.2,3.2
+U1329,S20329,2024-12-29,0,Mumbai,Social Media,168,6,Policy Benefit,Unclear paperwork required,35.1,0,67.4,1,1,0,Booked - RC Pending,0,1,0,,0,,,11.8,
+U1330,S20330,2024-11-27,1,Delhi,Social Media,186,4,Policy Benefit,RC cancellation confusion,38.6,0,81.8,1,1,0,Booked - RC Pending,1,0,0,,0,,,2.9,
+U1331,S20331,2025-05-01,1,Chennai,Email,22,3,RC Cancellation,High fees surprise,4.2,0,63.3,1,1,1,RC Cancelled / In Progress,1,0,1,0.0,1,5.0,Good support and clear instructions.,18.7,4.3
+U1332,S20332,2025-06-18,1,Mumbai,Direct,176,3,Documents,Scared by social posts,32.9,0,69.5,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,18.0,
+U1333,S20333,2025-04-17,0,Chennai,Email,353,7,Booking Help,Scared by social posts,22.3,0,56.8,0,4,0,Abandoned During Booking,0,0,1,1.0,0,,,30.3,1.5
+U1334,S20334,2024-12-26,1,Ahmedabad,Email,21,2,Policy Benefit,No pickup confirmation,21.2,0,64.5,0,1,0,Abandoned During Booking,1,0,0,,0,,,26.9,
+U1335,S20335,2024-11-16,0,Ahmedabad,Social Media,176,4,Scrapping Details,High fees surprise,5.2,0,50.4,1,1,0,Booked - RC Pending,1,0,1,0.0,1,5.0,Claimed benefits received quickly.,9.7,3.1
+U1336,S20336,2025-02-17,1,Bengaluru,Social Media,147,6,Scrapping Details,Unclear paperwork required,8.6,1,30.2,0,4,0,Visited - No Action,1,0,0,,1,1.0,"Took too long to cancel RC, support unhelpful.",19.3,
+U1337,S20337,2025-07-01,1,Kolkata,Social Media,76,8,RC Cancellation,No pickup confirmation,19.6,0,68.3,0,4,0,Visited - No Action,0,0,0,,0,,,19.5,
+U1338,S20338,2024-12-17,0,Delhi,Email,7,1,Documents,RC cancellation confusion,1.5,0,46.5,0,4,0,Abandoned During Booking,0,0,0,,1,3.0,Payment failed and no response.,2.7,
+U1339,S20339,2025-08-17,1,Jaipur,Direct,9,5,RC Cancellation,Payment timeline unclear,51.3,0,84.7,0,2,0,Inquiry Only,1,0,0,,0,,,12.2,
+U1340,S20340,2025-10-25,1,Lucknow,Organic Search,229,7,Process,High fees surprise,0.7,0,45.6,1,1,1,RC Cancelled / In Progress,1,0,1,1.0,0,,,14.8,1.5
+U1341,S20341,2025-09-08,0,Bengaluru,Direct,554,13,Payment,Payment timeline unclear,14.8,0,73.9,0,1,0,Inquiry Only,0,0,0,,1,5.0,Good support and clear instructions.,41.2,
+U1342,S20342,2025-05-10,1,Ahmedabad,Organic Search,135,7,Booking Help,High fees surprise,31.9,0,52.8,0,1,0,Inquiry Only,0,0,1,0.0,0,,,26.3,2.7
+U1343,S20343,2025-02-13,1,Hyderabad,Social Media,70,5,RC Cancellation,Unclear paperwork required,33.7,0,59.2,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,31.9,
+U1344,S20344,2025-02-17,0,Kolkata,Organic Search,125,7,RC Cancellation,No pickup confirmation,20.9,0,59.2,0,1,0,Visited - No Action,1,0,0,,0,,,6.0,
+U1345,S20345,2025-05-17,1,Lucknow,Direct,108,6,Booking Help,Scared by social posts,4.6,0,36.4,0,1,0,Visited - No Action,1,0,0,,1,2.0,Misleading social posts caused doubt.,38.3,
+U1346,S20346,2025-03-06,1,Hyderabad,Referral,58,3,Payment,No pickup confirmation,7.6,1,13.2,0,1,0,Inquiry Only,1,0,0,,0,,,39.6,
+U1347,S20347,2025-05-20,1,Bengaluru,Paid Ad,8,6,Process,Payment timeline unclear,60.8,0,64.6,0,1,0,Visited - No Action,0,0,1,1.0,1,4.0,Very satisfied with cancellation help.,0.0,1.7
+U1348,S20348,2025-07-21,1,Mumbai,Organic Search,206,9,Scrapping Details,High fees surprise,32.0,0,63.7,0,3,0,Inquiry Only,1,0,0,,0,,,15.5,
+U1349,S20349,2025-04-20,1,Jaipur,Paid Ad,55,4,Scrapping Details,Booking failed at payment,52.2,0,74.0,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,Claimed benefits received quickly.,29.9,
+U1350,S20350,2025-07-24,1,Chennai,Direct,204,8,Documents,RC cancellation confusion,30.6,0,68.0,0,2,0,Abandoned During Booking,1,0,0,,0,,,31.7,
+U1351,S20351,2025-09-29,1,Lucknow,Paid Ad,34,3,RC Cancellation,Scared by social posts,53.5,0,75.2,1,1,0,Booked - RC Pending,0,0,1,0.0,0,,,15.9,5.0
+U1352,S20352,2025-03-18,1,Lucknow,Paid Ad,0,1,Payment,Payment timeline unclear,44.7,0,74.7,0,1,0,Inquiry Only,1,0,0,,0,,,20.3,
+U1353,S20353,2024-11-28,1,Bengaluru,Organic Search,20,1,Documents,RC cancellation confusion,15.9,0,54.3,0,4,0,Abandoned During Booking,1,0,1,1.0,0,,,16.8,3.5
+U1354,S20354,2025-08-18,1,Lucknow,Social Media,75,8,Scrapping Details,Scared by social posts,32.0,1,51.7,0,2,0,Visited - No Action,1,0,0,,1,1.0,"Took too long to cancel RC, support unhelpful.",25.3,
+U1355,S20355,2025-06-21,1,Chennai,Paid Ad,346,8,Documents,RC cancellation confusion,11.8,0,60.7,0,1,0,Inquiry Only,1,0,1,1.0,0,,,38.4,3.1
+U1356,S20356,2025-01-03,1,Chennai,Direct,12,8,Documents,High fees surprise,9.2,0,52.0,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,Very satisfied with cancellation help.,14.7,
+U1357,S20357,2025-01-07,1,Hyderabad,Organic Search,231,5,Process,Unclear paperwork required,13.5,0,61.0,1,2,0,Booked - RC Pending,0,0,1,0.0,1,4.0,"Smooth scrapping process, pickup on time.",36.0,2.7
+U1358,S20358,2025-09-29,1,Mumbai,Direct,89,5,Process,Payment timeline unclear,43.8,0,70.4,0,1,0,Inquiry Only,1,0,0,,1,4.0,Good support and clear instructions.,14.6,
+U1359,S20359,2025-11-05,0,Chennai,Organic Search,209,6,Documents,Policy benefits unclear,16.8,0,46.2,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,13.8,
+U1360,S20360,2025-05-03,1,Jaipur,Social Media,42,5,Policy Benefit,Booking failed at payment,27.3,1,50.9,0,2,0,Abandoned During Booking,1,0,0,,0,,,33.8,
+U1361,S20361,2025-08-17,0,Lucknow,Paid Ad,219,5,Booking Help,Policy benefits unclear,16.7,0,51.1,0,3,0,Inquiry Only,1,0,1,1.0,0,,,35.1,1.6
+U1362,S20362,2025-03-04,0,Hyderabad,Direct,177,2,Scrapping Details,Payment timeline unclear,15.4,0,64.9,0,2,0,Visited - No Action,1,0,0,,0,,,34.2,
+U1363,S20363,2025-08-25,1,Ahmedabad,Email,31,1,Scrapping Details,Scared by social posts,50.3,0,77.7,1,1,0,Booked - RC Pending,1,0,0,,0,,,8.2,
+U1364,S20364,2025-10-18,0,Hyderabad,Email,16,4,Process,Payment timeline unclear,43.5,0,71.1,0,1,0,Abandoned During Booking,1,0,0,,0,,,18.4,
+U1365,S20365,2025-04-10,0,Jaipur,Social Media,243,9,Policy Benefit,Payment timeline unclear,50.0,0,60.0,0,1,0,Inquiry Only,1,0,1,1.0,1,4.0,Good support and clear instructions.,33.9,3.2
+U1366,S20366,2025-03-17,1,Kolkata,Social Media,396,10,Policy Benefit,High fees surprise,58.1,1,71.4,0,1,0,Visited - No Action,0,1,1,1.0,0,,,24.5,4.5
+U1367,S20367,2025-04-14,1,Hyderabad,Referral,3,3,RC Cancellation,No pickup confirmation,22.3,0,58.2,0,1,0,Inquiry Only,1,1,0,,1,2.0,"Confusing portal, couldn't complete booking.",11.1,
+U1368,S20368,2025-08-10,0,Ahmedabad,Direct,157,6,Booking Help,Booking failed at payment,15.0,0,62.6,0,3,0,Abandoned During Booking,1,0,1,1.0,1,3.0,Misleading social posts caused doubt.,29.5,4.4
+U1369,S20369,2025-02-22,0,Chennai,Organic Search,288,11,Documents,Unclear paperwork required,37.0,0,67.6,1,2,0,Booked - RC Pending,1,0,1,1.0,0,,,15.4,1.8
+U1370,S20370,2025-09-05,1,Pune,Referral,233,5,RC Cancellation,Unclear paperwork required,17.0,0,56.3,1,3,1,RC Cancelled / In Progress,0,1,0,,0,,,45.5,
+U1371,S20371,2025-07-14,0,Pune,Social Media,400,7,RC Cancellation,RC cancellation confusion,25.6,0,64.3,0,1,0,Inquiry Only,1,0,0,,0,,,42.5,
+U1372,S20372,2025-05-05,0,Pune,Organic Search,171,6,Policy Benefit,Unclear paperwork required,19.5,0,60.0,0,4,0,Visited - No Action,0,0,0,,1,4.0,"Smooth scrapping process, pickup on time.",31.2,
+U1373,S20373,2024-12-19,0,Kolkata,Paid Ad,70,3,Policy Benefit,Booking failed at payment,9.4,0,52.6,0,2,0,Abandoned During Booking,1,0,1,1.0,1,1.0,Payment failed and no response.,40.3,1.0
+U1374,S20374,2025-04-29,0,Ahmedabad,Paid Ad,44,5,Policy Benefit,RC cancellation confusion,45.9,0,72.5,0,2,0,Inquiry Only,0,0,1,1.0,0,,,24.8,3.6
+U1375,S20375,2025-07-15,0,Jaipur,Social Media,46,1,Documents,RC cancellation confusion,26.3,1,46.6,0,1,0,Inquiry Only,1,0,0,,0,,,33.2,
+U1376,S20376,2024-12-06,1,Bengaluru,Organic Search,154,6,Documents,Scared by social posts,46.3,0,77.1,0,3,0,Visited - No Action,1,0,1,0.0,1,4.0,Good support and clear instructions.,41.7,3.8
+U1377,S20377,2025-10-31,1,Pune,Organic Search,164,3,RC Cancellation,No pickup confirmation,31.8,0,66.2,0,3,0,Visited - No Action,1,1,0,,0,,,26.9,
+U1378,S20378,2025-09-12,1,Bengaluru,Organic Search,26,3,RC Cancellation,Policy benefits unclear,46.0,0,78.0,0,2,0,Inquiry Only,1,0,1,1.0,1,5.0,"Smooth scrapping process, pickup on time.",20.9,3.0
+U1379,S20379,2024-11-23,0,Kolkata,Social Media,243,4,Process,Scared by social posts,16.7,1,35.0,0,2,0,Abandoned During Booking,0,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",3.5,
+U1380,S20380,2025-09-22,1,Bengaluru,Direct,150,4,Scrapping Details,No pickup confirmation,59.2,1,77.4,0,2,0,Visited - No Action,1,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",23.0,
+U1381,S20381,2025-09-19,1,Lucknow,Paid Ad,99,3,Scrapping Details,No pickup confirmation,48.6,0,86.2,0,1,0,Visited - No Action,0,0,0,,0,,,33.9,
+U1382,S20382,2024-12-16,1,Kolkata,Organic Search,76,7,Scrapping Details,No pickup confirmation,7.6,1,39.9,0,2,0,Visited - No Action,1,0,1,1.0,0,,,35.3,1.5
+U1383,S20383,2025-05-02,1,Bengaluru,Organic Search,94,2,Process,Payment timeline unclear,28.3,0,48.6,0,3,0,Inquiry Only,1,0,0,,1,4.0,Good support and clear instructions.,30.1,
+U1384,S20384,2024-11-30,1,Hyderabad,Email,20,3,Scrapping Details,Scared by social posts,11.2,0,60.4,1,2,1,RC Cancelled / In Progress,1,0,0,,0,,,17.5,
+U1385,S20385,2025-09-27,0,Pune,Social Media,27,3,Policy Benefit,Policy benefits unclear,66.7,0,80.7,0,1,0,Visited - No Action,1,0,0,,0,,,0.3,
+U1386,S20386,2025-08-01,1,Mumbai,Social Media,11,2,Documents,High fees surprise,55.3,0,69.8,0,1,0,Visited - No Action,0,0,0,,0,,,18.1,
+U1387,S20387,2025-04-01,1,Delhi,Organic Search,20,2,Documents,No pickup confirmation,67.5,0,80.9,0,2,0,Visited - No Action,1,0,1,0.0,0,,,20.3,5.0
+U1388,S20388,2025-04-02,1,Kolkata,Direct,72,6,Scrapping Details,Policy benefits unclear,28.5,0,57.3,0,1,0,Inquiry Only,1,0,0,,1,4.0,"Smooth scrapping process, pickup on time.",20.2,
+U1389,S20389,2025-02-10,1,Chennai,Social Media,90,6,RC Cancellation,High fees surprise,27.8,1,48.0,0,1,0,Visited - No Action,0,0,0,,0,,,31.4,
+U1390,S20390,2025-10-30,1,Delhi,Organic Search,2,1,Booking Help,Booking failed at payment,34.6,0,80.2,0,1,0,Visited - No Action,1,0,1,0.0,0,,,47.8,5.0
+U1391,S20391,2025-09-28,1,Jaipur,Organic Search,191,5,Policy Benefit,High fees surprise,49.9,0,81.6,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",25.5,
+U1392,S20392,2025-08-25,1,Kolkata,Social Media,41,2,Process,Booking failed at payment,11.6,0,77.9,0,1,0,Abandoned During Booking,1,0,1,1.0,0,,,21.4,4.1
+U1393,S20393,2025-06-13,1,Kolkata,Referral,291,4,Booking Help,Unclear paperwork required,25.7,0,50.4,1,1,1,RC Cancelled / In Progress,1,1,1,1.0,0,,,20.9,2.6
+U1394,S20394,2025-10-18,1,Bengaluru,Referral,411,7,Documents,High fees surprise,44.2,0,68.1,1,1,0,Booked - RC Pending,1,0,0,,0,,,25.5,
+U1395,S20395,2024-12-31,1,Kolkata,Social Media,24,2,Scrapping Details,Booking failed at payment,57.2,1,51.1,0,3,0,Visited - No Action,1,0,0,,0,,,14.1,
+U1396,S20396,2025-04-12,1,Pune,Direct,74,4,Process,No pickup confirmation,34.5,1,57.1,0,4,0,Visited - No Action,1,0,1,0.0,1,2.0,Misleading social posts caused doubt.,25.4,3.3
+U1397,S20397,2025-05-15,1,Ahmedabad,Organic Search,0,3,Policy Benefit,Payment timeline unclear,54.2,0,75.3,1,1,1,RC Cancelled / In Progress,0,1,0,,0,,,29.4,
+U1398,S20398,2025-01-12,0,Ahmedabad,Social Media,109,3,Documents,High fees surprise,64.2,0,83.6,0,1,0,Abandoned During Booking,1,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",26.5,
+U1399,S20399,2025-05-19,1,Jaipur,Direct,112,4,Scrapping Details,RC cancellation confusion,21.5,0,65.8,0,3,0,Visited - No Action,0,1,0,,1,4.0,Good support and clear instructions.,29.5,
+U1400,S20400,2025-03-15,1,Lucknow,Organic Search,34,2,Policy Benefit,Booking failed at payment,34.1,0,55.4,1,1,0,Booked - RC Pending,1,1,0,,0,,,29.2,
+U1401,S20401,2025-04-09,0,Mumbai,Referral,98,5,RC Cancellation,Scared by social posts,32.1,0,61.1,0,1,0,Inquiry Only,1,0,1,1.0,0,,,2.7,2.4
+U1402,S20402,2025-09-20,1,Lucknow,Organic Search,30,2,Booking Help,Booking failed at payment,28.9,0,72.4,0,3,0,Visited - No Action,1,1,0,,0,,,31.6,
+U1403,S20403,2025-01-07,0,Pune,Paid Ad,21,7,Booking Help,High fees surprise,29.5,0,60.4,0,4,0,Inquiry Only,1,0,0,,1,4.0,Claimed benefits received quickly.,15.9,
+U1404,S20404,2025-10-18,1,Pune,Social Media,126,5,Booking Help,Booking failed at payment,29.8,1,31.2,0,2,0,Visited - No Action,1,0,1,1.0,0,,,10.8,1.0
+U1405,S20405,2025-09-11,0,Hyderabad,Social Media,47,5,Payment,Policy benefits unclear,5.0,1,25.3,0,1,0,Abandoned During Booking,0,0,0,,0,,,10.7,
+U1406,S20406,2025-05-09,0,Ahmedabad,Direct,107,2,Scrapping Details,Scared by social posts,26.2,0,60.8,0,1,0,Visited - No Action,0,0,1,1.0,0,,,29.2,1.5
+U1407,S20407,2025-04-29,1,Delhi,Organic Search,68,1,Policy Benefit,High fees surprise,38.7,0,70.7,0,1,0,Visited - No Action,1,0,1,0.0,0,,,21.3,3.8
+U1408,S20408,2025-10-02,0,Chennai,Referral,498,10,Booking Help,Payment timeline unclear,38.1,0,68.5,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,3.8,
+U1409,S20409,2025-08-08,1,Kolkata,Social Media,19,5,Scrapping Details,Policy benefits unclear,12.3,0,51.2,0,3,0,Inquiry Only,1,0,0,,0,,,29.7,
+U1410,S20410,2025-01-03,1,Mumbai,Social Media,74,2,RC Cancellation,Scared by social posts,47.8,1,61.4,0,3,0,Abandoned During Booking,1,0,1,1.0,1,3.0,"Took too long to cancel RC, support unhelpful.",6.7,4.4
+U1411,S20411,2025-02-19,1,Chennai,Email,136,3,Booking Help,RC cancellation confusion,36.9,0,67.4,1,1,1,RC Cancelled / In Progress,1,0,0,,1,4.0,Good support and clear instructions.,25.7,
+U1412,S20412,2025-08-01,1,Lucknow,Direct,60,5,Policy Benefit,Booking failed at payment,33.8,0,68.6,0,2,0,Visited - No Action,0,0,0,,0,,,26.9,
+U1413,S20413,2025-01-02,0,Chennai,Organic Search,441,10,Scrapping Details,Booking failed at payment,17.0,1,34.0,0,1,0,Abandoned During Booking,1,0,0,,0,,,34.6,
+U1414,S20414,2025-01-09,1,Hyderabad,Direct,153,6,Booking Help,Unclear paperwork required,34.0,0,79.1,1,1,1,RC Cancelled / In Progress,0,0,0,,1,5.0,Good support and clear instructions.,45.4,
+U1415,S20415,2025-02-26,1,Mumbai,Organic Search,128,4,Policy Benefit,Scared by social posts,21.3,0,57.5,0,3,0,Visited - No Action,1,0,1,0.0,0,,,7.6,5.0
+U1416,S20416,2024-11-15,1,Mumbai,Organic Search,169,6,Documents,Booking failed at payment,52.8,0,77.0,1,1,1,RC Cancelled / In Progress,1,0,1,0.0,0,,,23.4,2.4
+U1417,S20417,2025-02-21,1,Hyderabad,Social Media,366,8,RC Cancellation,Unclear paperwork required,9.1,1,42.8,0,2,0,Inquiry Only,1,0,1,1.0,0,,,20.7,3.4
+U1418,S20418,2025-05-25,1,Pune,Email,286,10,Scrapping Details,Unclear paperwork required,32.6,0,68.5,0,2,0,Visited - No Action,1,0,0,,1,4.0,Very satisfied with cancellation help.,29.2,
+U1419,S20419,2025-07-30,1,Hyderabad,Organic Search,154,5,Policy Benefit,High fees surprise,17.2,0,60.6,1,1,1,RC Cancelled / In Progress,1,1,0,,0,,,26.6,
+U1420,S20420,2025-11-10,1,Pune,Direct,165,5,Policy Benefit,Booking failed at payment,22.1,0,45.3,0,3,0,Inquiry Only,1,0,1,0.0,0,,,19.8,3.9
+U1421,S20421,2025-10-26,1,Delhi,Organic Search,18,5,Payment,Policy benefits unclear,22.0,0,66.4,0,3,0,Visited - No Action,0,0,1,1.0,1,4.0,Good support and clear instructions.,18.7,1.5
+U1422,S20422,2024-12-27,1,Jaipur,Direct,13,4,Scrapping Details,RC cancellation confusion,16.0,0,58.4,0,2,0,Visited - No Action,0,0,1,1.0,1,2.0,"Took too long to cancel RC, support unhelpful.",10.6,2.4
+U1423,S20423,2025-10-31,0,Pune,Social Media,101,2,Documents,Policy benefits unclear,5.1,1,36.9,0,1,0,Visited - No Action,1,1,1,1.0,0,,,35.9,1.0
+U1424,S20424,2025-09-17,1,Chennai,Direct,2,4,Scrapping Details,Policy benefits unclear,38.7,0,70.8,1,3,0,Booked - RC Pending,0,0,0,,0,,,29.5,
+U1425,S20425,2025-09-14,1,Pune,Organic Search,79,4,RC Cancellation,Booking failed at payment,15.2,0,53.1,0,2,0,Visited - No Action,1,0,0,,0,,,35.0,
+U1426,S20426,2025-04-03,1,Jaipur,Direct,28,5,Payment,No pickup confirmation,37.8,1,56.1,0,2,0,Abandoned During Booking,0,0,1,1.0,0,,,20.3,3.2
+U1427,S20427,2025-08-06,1,Lucknow,Email,50,4,Scrapping Details,Payment timeline unclear,28.6,1,45.9,0,2,0,Abandoned During Booking,1,0,0,,1,2.0,"Took too long to cancel RC, support unhelpful.",16.1,
+U1428,S20428,2025-03-14,1,Kolkata,Direct,179,6,Scrapping Details,Unclear paperwork required,16.0,0,47.7,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,11.1,
+U1429,S20429,2025-02-24,0,Hyderabad,Social Media,340,11,Booking Help,Booking failed at payment,9.3,0,65.1,0,1,0,Inquiry Only,1,0,0,,1,3.0,Payment failed and no response.,28.3,
+U1430,S20430,2025-04-17,0,Kolkata,Email,9,4,Policy Benefit,High fees surprise,37.6,0,57.4,0,1,0,Visited - No Action,1,0,1,1.0,1,3.0,"Confusing portal, couldn't complete booking.",11.5,2.6
+U1431,S20431,2025-04-06,1,Hyderabad,Organic Search,91,2,RC Cancellation,Unclear paperwork required,24.2,0,69.3,0,2,0,Visited - No Action,1,0,1,1.0,1,3.0,"Confusing portal, couldn't complete booking.",46.2,2.4
+U1432,S20432,2025-04-04,1,Delhi,Direct,256,5,Documents,RC cancellation confusion,22.1,0,72.9,0,2,0,Inquiry Only,1,0,1,1.0,1,4.0,Very satisfied with cancellation help.,8.3,5.0
+U1433,S20433,2025-03-10,1,Ahmedabad,Referral,10,1,Payment,No pickup confirmation,17.7,0,50.0,0,2,0,Abandoned During Booking,1,0,0,,0,,,27.3,
+U1434,S20434,2025-09-25,1,Chennai,Organic Search,208,5,Policy Benefit,Payment timeline unclear,31.9,0,65.0,0,1,0,Visited - No Action,1,0,0,,0,,,42.8,
+U1435,S20435,2025-08-12,1,Chennai,Social Media,53,3,Process,Booking failed at payment,47.6,1,52.1,0,1,0,Abandoned During Booking,1,1,0,,0,,,31.2,
+U1436,S20436,2025-02-10,0,Lucknow,Organic Search,46,3,RC Cancellation,RC cancellation confusion,1.0,0,49.1,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,26.1,
+U1437,S20437,2025-01-07,1,Ahmedabad,Social Media,455,10,Payment,Scared by social posts,11.9,1,50.6,0,3,0,Abandoned During Booking,1,0,1,1.0,0,,,12.4,3.4
+U1438,S20438,2025-10-22,1,Ahmedabad,Social Media,26,3,Documents,No pickup confirmation,24.0,0,53.2,0,2,0,Abandoned During Booking,1,0,1,1.0,0,,,7.4,3.0
+U1439,S20439,2025-06-27,1,Hyderabad,Paid Ad,141,6,Payment,Policy benefits unclear,23.3,0,59.2,0,2,0,Visited - No Action,0,0,0,,0,,,33.2,
+U1440,S20440,2025-03-07,0,Chennai,Social Media,206,6,Payment,No pickup confirmation,40.5,0,82.3,1,1,0,Booked - RC Pending,1,0,1,0.0,0,,,42.1,3.7
+U1441,S20441,2025-09-24,1,Chennai,Paid Ad,5,6,Payment,RC cancellation confusion,24.6,0,59.7,0,2,0,Visited - No Action,1,0,1,1.0,1,2.0,Misleading social posts caused doubt.,18.7,2.7
+U1442,S20442,2025-08-16,1,Ahmedabad,Paid Ad,133,4,Booking Help,Booking failed at payment,52.9,1,49.0,1,2,0,Booked - RC Pending,1,0,0,,1,4.0,Very satisfied with cancellation help.,10.3,
+U1443,S20443,2025-03-17,0,Hyderabad,Organic Search,363,9,Process,No pickup confirmation,44.3,0,74.3,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,Very satisfied with cancellation help.,0.0,
+U1444,S20444,2025-03-19,0,Pune,Referral,15,3,Documents,Booking failed at payment,25.7,0,69.3,0,2,0,Visited - No Action,1,0,0,,0,,,12.2,
+U1445,S20445,2025-01-07,1,Pune,Organic Search,271,6,Documents,High fees surprise,22.3,0,58.0,1,1,0,Booked - RC Pending,1,1,1,0.0,0,,,22.6,3.2
+U1446,S20446,2025-03-12,1,Jaipur,Referral,108,1,Documents,Booking failed at payment,50.8,0,79.8,0,2,0,Inquiry Only,1,0,0,,1,4.0,Very satisfied with cancellation help.,43.2,
+U1447,S20447,2024-11-11,0,Bengaluru,Social Media,115,3,Policy Benefit,RC cancellation confusion,22.5,0,50.2,0,2,0,Visited - No Action,0,0,1,1.0,1,3.0,"Confusing portal, couldn't complete booking.",32.1,3.0
+U1448,S20448,2025-07-07,1,Mumbai,Paid Ad,113,9,RC Cancellation,Payment timeline unclear,23.7,1,31.3,0,2,0,Visited - No Action,1,0,0,,1,1.0,"Confusing portal, couldn't complete booking.",27.7,
+U1449,S20449,2025-08-27,1,Delhi,Direct,42,4,Documents,High fees surprise,3.9,0,48.4,0,2,0,Inquiry Only,0,0,1,1.0,0,,,19.2,2.7
+U1450,S20450,2025-02-14,1,Hyderabad,Social Media,328,8,RC Cancellation,Payment timeline unclear,2.9,0,56.2,1,1,1,RC Cancelled / In Progress,1,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",17.0,
+U1451,S20451,2025-03-16,1,Pune,Social Media,353,9,Documents,No pickup confirmation,55.9,0,84.0,0,4,0,Visited - No Action,1,1,0,,1,4.0,Very satisfied with cancellation help.,40.9,
+U1452,S20452,2025-03-08,0,Lucknow,Organic Search,117,4,Process,Policy benefits unclear,23.4,1,32.2,0,3,0,Visited - No Action,1,0,0,,1,1.0,Misleading social posts caused doubt.,26.4,
+U1453,S20453,2024-12-28,0,Mumbai,Social Media,183,8,Policy Benefit,Scared by social posts,32.8,1,52.2,0,1,0,Inquiry Only,1,0,0,,0,,,0.0,
+U1454,S20454,2025-02-07,1,Mumbai,Organic Search,113,3,Policy Benefit,RC cancellation confusion,10.3,0,56.5,0,2,0,Inquiry Only,1,0,1,1.0,0,,,15.9,1.6
+U1455,S20455,2025-07-05,1,Mumbai,Organic Search,79,4,Payment,Payment timeline unclear,46.6,0,66.3,1,2,0,Booked - RC Pending,1,0,1,1.0,0,,,13.7,3.5
+U1456,S20456,2025-08-09,1,Ahmedabad,Paid Ad,129,7,Booking Help,Scared by social posts,19.2,0,48.9,0,1,0,Inquiry Only,1,0,0,,1,1.0,"Confusing portal, couldn't complete booking.",17.4,
+U1457,S20457,2025-05-18,1,Jaipur,Organic Search,96,4,Policy Benefit,Unclear paperwork required,37.5,0,70.6,1,1,0,Booked - RC Pending,0,1,0,,0,,,30.8,
+U1458,S20458,2025-05-21,0,Lucknow,Paid Ad,109,4,Policy Benefit,Booking failed at payment,24.5,0,72.6,0,2,0,Visited - No Action,0,0,0,,1,2.0,Payment failed and no response.,22.7,
+U1459,S20459,2025-01-18,1,Bengaluru,Organic Search,183,5,Process,Payment timeline unclear,23.2,0,61.9,1,1,0,Booked - RC Pending,1,0,0,,1,2.0,Payment failed and no response.,23.1,
+U1460,S20460,2025-08-15,1,Lucknow,Organic Search,78,3,Documents,High fees surprise,35.6,0,60.3,0,2,0,Inquiry Only,0,0,0,,0,,,39.8,
+U1461,S20461,2025-10-25,1,Lucknow,Organic Search,4,2,Scrapping Details,RC cancellation confusion,29.9,0,50.0,1,2,0,Booked - RC Pending,1,0,0,,1,4.0,Good support and clear instructions.,15.6,
+U1462,S20462,2025-07-15,1,Hyderabad,Email,21,7,Policy Benefit,Booking failed at payment,38.2,0,81.3,0,1,0,Inquiry Only,1,0,1,1.0,0,,,46.4,5.0
+U1463,S20463,2025-01-25,1,Jaipur,Organic Search,69,4,Policy Benefit,Scared by social posts,10.8,0,63.7,0,1,0,Visited - No Action,1,0,0,,1,3.0,"Took too long to cancel RC, support unhelpful.",15.9,
+U1464,S20464,2025-04-13,0,Kolkata,Social Media,154,3,Scrapping Details,RC cancellation confusion,21.1,1,43.0,0,1,0,Inquiry Only,1,1,1,1.0,1,2.0,Payment failed and no response.,25.1,1.5
+U1465,S20465,2025-04-03,1,Jaipur,Organic Search,107,8,Booking Help,Payment timeline unclear,56.2,0,89.9,1,2,1,RC Cancelled / In Progress,1,0,1,0.0,0,,,20.6,4.7
+U1466,S20466,2025-02-04,0,Kolkata,Email,126,10,RC Cancellation,Policy benefits unclear,9.0,0,56.3,0,4,0,Visited - No Action,0,0,0,,0,,,25.5,
+U1467,S20467,2025-05-14,1,Bengaluru,Organic Search,78,7,Process,High fees surprise,24.5,0,58.0,0,2,0,Visited - No Action,1,0,0,,0,,,29.3,
+U1468,S20468,2025-08-22,1,Hyderabad,Email,114,4,Scrapping Details,Unclear paperwork required,16.6,0,62.7,0,2,0,Visited - No Action,1,0,0,,0,,,29.2,
+U1469,S20469,2025-06-18,1,Ahmedabad,Social Media,47,4,Scrapping Details,RC cancellation confusion,22.4,1,34.6,0,4,0,Visited - No Action,0,1,1,0.0,0,,,15.0,3.0
+U1470,S20470,2025-01-18,0,Mumbai,Organic Search,76,2,Booking Help,Policy benefits unclear,24.2,1,34.1,0,1,0,Visited - No Action,1,0,0,,0,,,10.5,
+U1471,S20471,2024-12-27,0,Hyderabad,Referral,163,4,Policy Benefit,Payment timeline unclear,19.6,1,46.0,1,1,0,Booked - RC Pending,1,0,1,1.0,0,,,54.0,1.9
+U1472,S20472,2025-02-12,1,Ahmedabad,Social Media,246,6,Policy Benefit,High fees surprise,39.3,1,56.5,0,2,0,Abandoned During Booking,1,0,0,,1,3.0,"Took too long to cancel RC, support unhelpful.",18.2,
+U1473,S20473,2025-07-06,1,Hyderabad,Paid Ad,68,5,Process,Booking failed at payment,19.5,0,49.6,0,2,0,Visited - No Action,1,0,0,,1,3.0,Payment failed and no response.,32.4,
+U1474,S20474,2025-06-02,0,Ahmedabad,Direct,5,5,Payment,Scared by social posts,13.9,0,47.1,0,1,0,Abandoned During Booking,1,0,0,,0,,,4.7,
+U1475,S20475,2025-06-16,1,Hyderabad,Email,21,1,Payment,Payment timeline unclear,34.6,0,63.7,1,1,1,RC Cancelled / In Progress,1,0,1,0.0,1,5.0,Claimed benefits received quickly.,20.6,4.4
+U1476,S20476,2025-10-17,1,Jaipur,Social Media,2,1,Scrapping Details,No pickup confirmation,2.8,1,25.7,0,3,0,Inquiry Only,1,0,1,1.0,1,1.0,"Took too long to cancel RC, support unhelpful.",22.5,1.0
+U1477,S20477,2024-12-19,0,Jaipur,Paid Ad,127,6,Policy Benefit,Unclear paperwork required,3.6,0,55.6,0,1,0,Visited - No Action,0,0,0,,1,3.0,Payment failed and no response.,29.7,
+U1478,S20478,2025-02-18,1,Jaipur,Direct,48,1,Scrapping Details,Unclear paperwork required,18.2,0,59.5,1,1,1,RC Cancelled / In Progress,0,0,0,,1,5.0,"Smooth scrapping process, pickup on time.",0.0,
+U1479,S20479,2025-08-26,1,Mumbai,Direct,93,6,Scrapping Details,Booking failed at payment,41.0,0,79.8,0,1,0,Visited - No Action,1,1,0,,1,5.0,Very satisfied with cancellation help.,26.0,
+U1480,S20480,2025-07-22,1,Delhi,Referral,81,3,Policy Benefit,High fees surprise,41.8,0,73.4,0,3,0,Inquiry Only,1,1,0,,1,2.0,"Confusing portal, couldn't complete booking.",10.2,
+U1481,S20481,2025-06-20,1,Chennai,Direct,10,1,Booking Help,Payment timeline unclear,19.8,0,54.7,0,2,0,Inquiry Only,1,0,0,,1,2.0,"Confusing portal, couldn't complete booking.",27.9,
+U1482,S20482,2025-11-02,1,Kolkata,Organic Search,61,5,RC Cancellation,Payment timeline unclear,7.7,0,38.7,0,3,0,Visited - No Action,0,0,0,,1,3.0,"Confusing portal, couldn't complete booking.",11.6,
+U1483,S20483,2024-12-03,0,Jaipur,Email,29,2,RC Cancellation,Policy benefits unclear,33.3,1,48.1,0,1,0,Visited - No Action,1,0,0,,0,,,13.7,
+U1484,S20484,2025-07-18,1,Delhi,Organic Search,65,4,Booking Help,No pickup confirmation,7.6,1,20.1,0,1,0,Inquiry Only,1,0,0,,1,2.0,"Confusing portal, couldn't complete booking.",20.7,
+U1485,S20485,2024-11-20,1,Kolkata,Paid Ad,27,2,Scrapping Details,Scared by social posts,35.3,0,62.4,1,3,1,RC Cancelled / In Progress,0,0,1,1.0,0,,,11.4,3.4
+U1486,S20486,2025-07-14,1,Hyderabad,Social Media,220,7,Booking Help,High fees surprise,4.4,0,46.4,0,1,0,Visited - No Action,0,0,0,,0,,,18.3,
+U1487,S20487,2025-10-01,1,Bengaluru,Social Media,22,4,Documents,RC cancellation confusion,36.7,1,44.3,0,1,0,Abandoned During Booking,1,0,1,0.0,0,,,9.7,1.4
+U1488,S20488,2025-02-18,0,Ahmedabad,Organic Search,388,8,Policy Benefit,Scared by social posts,23.0,0,51.0,1,1,0,Booked - RC Pending,1,0,0,,0,,,2.0,
+U1489,S20489,2025-08-27,1,Delhi,Direct,64,8,Documents,No pickup confirmation,43.3,0,65.8,1,1,0,Booked - RC Pending,1,0,1,1.0,1,5.0,Good support and clear instructions.,36.2,2.8
+U1490,S20490,2025-05-09,1,Lucknow,Paid Ad,224,7,Payment,Scared by social posts,18.2,0,68.3,0,2,0,Inquiry Only,1,0,0,,1,3.0,Payment failed and no response.,8.4,
+U1491,S20491,2025-06-21,0,Pune,Social Media,118,5,Policy Benefit,Payment timeline unclear,21.6,0,69.9,1,1,1,RC Cancelled / In Progress,1,0,0,,0,,,21.9,
+U1492,S20492,2025-07-18,1,Delhi,Referral,159,7,Policy Benefit,High fees surprise,21.5,0,73.0,0,2,0,Visited - No Action,1,0,1,1.0,1,5.0,Very satisfied with cancellation help.,33.0,3.0
+U1493,S20493,2025-04-06,1,Jaipur,Social Media,175,9,Process,Scared by social posts,39.9,1,50.0,0,2,0,Visited - No Action,1,0,1,1.0,0,,,16.6,3.6
+U1494,S20494,2025-02-14,1,Jaipur,Organic Search,84,3,Policy Benefit,Booking failed at payment,15.6,0,60.0,0,2,0,Visited - No Action,1,0,0,,0,,,14.1,
+U1495,S20495,2025-07-25,1,Delhi,Organic Search,94,8,Payment,Unclear paperwork required,49.5,0,84.0,0,4,0,Abandoned During Booking,1,0,0,,1,4.0,Very satisfied with cancellation help.,26.7,
+U1496,S20496,2025-10-01,1,Ahmedabad,Email,86,5,RC Cancellation,RC cancellation confusion,10.3,1,23.4,0,1,0,Visited - No Action,1,0,0,,0,,,37.4,
+U1497,S20497,2024-11-14,1,Kolkata,Organic Search,106,10,RC Cancellation,Policy benefits unclear,63.6,0,88.2,0,1,0,Visited - No Action,1,1,1,1.0,0,,,10.0,5.0
+U1498,S20498,2024-11-26,0,Hyderabad,Paid Ad,3,3,Scrapping Details,High fees surprise,33.0,0,76.9,0,1,0,Inquiry Only,0,0,0,,1,4.0,Very satisfied with cancellation help.,22.2,
+U1499,S20499,2025-08-17,1,Pune,Social Media,60,5,Policy Benefit,High fees surprise,19.4,1,32.6,0,1,0,Visited - No Action,1,0,1,1.0,1,3.0,Payment failed and no response.,3.2,1.3
